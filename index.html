@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bakı 3D</title>
+<script>
+// the painted look is the default; ?style=real and ?style=gold open the two earlier looks
+if (!new URLSearchParams(location.search).get('style')) document.documentElement.dataset.style = 'paint';
+</script>
+<style>
+html,body{margin:0;height:100%;background:#8fb4cf;overflow:hidden;font:500 15px system-ui,sans-serif;color:#fff}
+canvas{display:block}
+#load{position:fixed;inset:0;display:grid;place-items:center;font-size:17px;color:#26323a;background:#c9d8de;transition:opacity .5s}
+#day{position:fixed;left:50%;bottom:30px;transform:translateX(-50%);width:min(620px,calc(100vw - 24px));box-sizing:border-box;background:#131b28e6;border-radius:8px;padding:10px 12px}
+#row{display:flex;flex-wrap:wrap;gap:6px}
+#row button{flex:1 1 auto;min-height:40px;border:0;border-radius:5px;background:#2b374b;color:#fff;font:inherit;padding:0 10px;cursor:pointer}
+#row button:hover{background:#3a4a63}
+#row button[aria-pressed=true]{background:#f3c98b;color:#1b2230}
+#row button:focus-visible,#hour:focus-visible{outline:2px solid #fff;outline-offset:2px}
+#line{display:flex;align-items:center;gap:12px;margin-top:8px}
+#hour{flex:1;min-width:0;height:28px;accent-color:#f3c98b}
+#clock{font-variant-numeric:tabular-nums;min-width:44px;text-align:right}
+#hint{position:fixed;left:50%;top:14px;transform:translateX(-50%);max-width:calc(100vw - 24px);box-sizing:border-box;padding:8px 14px;border-radius:8px;background:#131b28d9;font-size:14px;line-height:1.45;text-align:center;opacity:0;transition:opacity .4s;pointer-events:none}
+#credit{position:fixed;right:8px;bottom:6px;font-size:11px;text-shadow:0 1px 2px #000a}
+#credit a{color:inherit}
+html:not([data-style=paint]) #day{display:none}
+#stats{position:fixed;left:8px;top:8px;font:12px ui-monospace,monospace;color:#fff;background:#0009;padding:6px 8px;white-space:pre}
+</style>
+</head>
+<body>
+<div id="load" role="status">Şəhər qurulur…</div>
+<div id="hint" role="status"></div>
+<div id="day">
+  <div id="row"></div>
+  <div id="line"><input id="hour" type="range" min="0" max="24" step="0.05" aria-label="Günün saatı"><output id="clock" for="hour"></output></div>
+</div>
+<div id="credit">© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (ODbL) · GlobalBuildingAtlas · SRTM NASA/USGS · Copernicus Sentinel 2026 · Meta/WRI (CC BY 4.0)</div>
+<script type="module">
+if (document.documentElement.dataset.style === 'paint') await import('/src/paint.js'); else await import('/src/main.js');
+</script>
+</body>
+</html>

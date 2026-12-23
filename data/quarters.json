@@ -1,0 +1,168 @@
+[
+ {
+  "n": "Bayırşəhər",
+  "src": "Wikimedia Commons 2024-2026: H. Aslanov, M. Muxtarov, Ə. Quliyev, B. Səfəroğlu",
+  "box": [
+   -460,
+   560,
+   -120,
+   880
+  ],
+  "c": [
+   "b89a63",
+   "c2a571",
+   "a98b5c",
+   "cbb383",
+   "9f8761",
+   "c9ab73"
+  ],
+  "gf": [
+   "plain",
+   "plain",
+   "rust",
+   "rust",
+   "shop"
+  ],
+  "win": [
+   "rect",
+   "rect",
+   "rect",
+   "arch",
+   "mix"
+  ],
+  "bal": [
+   0.1,
+   0.5
+  ],
+  "glazed": 0.4
+ },
+ {
+  "n": "M. Hüseyn - Ş. Şamil",
+  "src": "Wikimedia Commons 2024: M. Hüseyn 61-80, B. Sərdarov 8-24, Ş. Şamil 13-25",
+  "box": [
+   -800,
+   -200,
+   -400,
+   620
+  ],
+  "c": [
+   "cdb27f",
+   "d3ccbc",
+   "b9b2a2",
+   "c9b48e",
+   "bfa678",
+   "a88a68"
+  ],
+  "gf": [
+   "rust",
+   "rust",
+   "plain"
+  ],
+  "win": [
+   "rect",
+   "rect",
+   "mix",
+   "top"
+  ],
+  "bal": [
+   0.2,
+   0.6
+  ],
+  "glazed": 0.2
+ },
+ {
+  "n": "Ü. Hacıbəyli - S. Vurğun",
+  "src": "Mapillary 2015: Ü. Hacıbəyli, X. Xəlilov, Neftçilər",
+  "box": [
+   400,
+   300,
+   1040,
+   760
+  ],
+  "c": [
+   "cfba8c",
+   "c4ad80",
+   "d8c79f",
+   "b9a581",
+   "d2bd92"
+  ],
+  "gf": [
+   "rust",
+   "rust",
+   "shop"
+  ],
+  "win": [
+   "rect",
+   "mix",
+   "arch"
+  ],
+  "bal": [
+   0.4,
+   0.85
+  ],
+  "glazed": 0.12,
+  "pil": 0.3
+ },
+ {
+  "n": "Mərkəz",
+  "src": "Wikimedia Commons, Mapillary: İstiqlaliyyət, Nizami, Fəvvarələr",
+  "box": [
+   -120,
+   230,
+   400,
+   760
+  ],
+  "c": [
+   "ccb68a",
+   "d8c8a0",
+   "c0a878",
+   "dccfae",
+   "c4ad82"
+  ],
+  "gf": [
+   "shop",
+   "shop",
+   "rust"
+  ],
+  "win": [
+   "rect",
+   "mix",
+   "arch",
+   "lunette"
+  ],
+  "bal": [
+   0.25,
+   0.7
+  ],
+  "glazed": 0.08,
+  "pil": 0.35
+ },
+ {
+  "n": "Bulvar qarşısı",
+  "src": "Mapillary 2015: Neftçilər prospekti",
+  "box": [
+   -250,
+   -800,
+   -40,
+   -380
+  ],
+  "c": [
+   "d8bd88",
+   "e0d9c8",
+   "cdb788"
+  ],
+  "gf": [
+   "arch",
+   "rust"
+  ],
+  "win": [
+   "mix",
+   "arch"
+  ],
+  "bal": [
+   0.35,
+   0.6
+  ],
+  "glazed": 0.05
+ }
+]

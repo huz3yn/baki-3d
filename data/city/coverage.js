@@ -1,0 +1,1 @@
+window.CITY_COVERAGE = {};

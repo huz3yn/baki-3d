@@ -1,0 +1,559 @@
+id,name,address,type,part,has_parts,levels,height,base,levels_known,roof,colour,material,area_m2,dist_m,x,y,osm_url
+1416571005,,,yes,False,False,3,10.0,0.0,False,flat,,,305.5,19,12.2,14.2,https://www.openstreetmap.org/way/1416571005
+1416571006,,,yes,False,False,3,10.0,0.0,False,flat,,,262.5,22,22.2,1.0,https://www.openstreetmap.org/way/1416571006
+1416571004,,,yes,False,False,3,10.0,0.0,False,flat,,,57.6,26,22.8,13.5,https://www.openstreetmap.org/way/1416571004
+1416571008,,,yes,False,False,3,10.0,0.0,False,flat,,,478.8,34,33.8,-5.9,https://www.openstreetmap.org/way/1416571008
+1416571002,,,yes,False,False,3,10.0,0.0,False,flat,,,84.4,35,24.9,24.7,https://www.openstreetmap.org/way/1416571002
+822846456,,3,house,False,False,2,7.0,0.0,False,flat,,,181.8,38,35.4,15.0,https://www.openstreetmap.org/way/822846456
+1416571001,,,yes,False,False,3,10.0,0.0,False,flat,,,163.2,43,26.6,33.2,https://www.openstreetmap.org/way/1416571001
+1416571007,,,yes,False,False,3,10.0,0.0,False,flat,,,212.5,45,44.8,1.0,https://www.openstreetmap.org/way/1416571007
+1416571003,,,yes,False,False,3,10.0,0.0,False,flat,,,474.9,50,17.3,46.9,https://www.openstreetmap.org/way/1416571003
+1416570999,,,yes,False,False,3,10.0,0.0,False,flat,,,102.1,59,48.4,33.7,https://www.openstreetmap.org/way/1416570999
+1416570998,,,yes,False,False,3,10.0,0.0,False,flat,,,103.9,60,37.4,47.5,https://www.openstreetmap.org/way/1416570998
+1416571000,,,yes,False,False,3,10.0,0.0,False,flat,,,221.1,61,54.3,27.8,https://www.openstreetmap.org/way/1416571000
+1512710103,,,yes,False,False,5,16.0,0.0,True,flat,,,9.6,61,-59.4,-13.2,https://www.openstreetmap.org/way/1512710103
+1416585406,,,yes,False,False,3,10.0,0.0,False,flat,,,260.2,62,30.4,-54.1,https://www.openstreetmap.org/way/1416585406
+1416585404,,,yes,False,False,3,10.0,0.0,False,flat,,,334.3,64,24.7,-59.4,https://www.openstreetmap.org/way/1416585404
+1512710104,,,yes,False,False,1,3.5,0.0,True,flat,,,278.0,64,-64.0,-1.4,https://www.openstreetmap.org/way/1512710104
+1416585403,,,yes,False,False,3,10.0,0.0,False,flat,,,1099.6,65,60.0,-26.2,https://www.openstreetmap.org/way/1416585403
+1416570991,,,yes,False,False,3,10.0,0.0,False,flat,,,283.7,69,66.3,19.7,https://www.openstreetmap.org/way/1416570991
+1375532109,,,yes,False,False,3,10.0,0.0,False,flat,,,53.4,71,64.5,29.7,https://www.openstreetmap.org/way/1375532109
+1416585401,,,yes,False,False,3,10.0,0.0,False,flat,,,226.2,73,73.2,-3.5,https://www.openstreetmap.org/way/1416585401
+1416585405,,,yes,False,False,3,10.0,0.0,False,flat,,,246.6,73,11.1,-72.1,https://www.openstreetmap.org/way/1416585405
+1416570997,,,yes,False,False,3,10.0,0.0,False,flat,,,557.8,75,50.9,54.5,https://www.openstreetmap.org/way/1416570997
+1416585402,,,yes,False,False,3,10.0,0.0,False,flat,,,74.1,75,69.7,-26.8,https://www.openstreetmap.org/way/1416585402
+1450216129,,,yes,False,False,3,10.0,0.0,False,flat,,,289.9,76,11.0,75.7,https://www.openstreetmap.org/way/1450216129
+1326224053,,51,yes,False,False,3,10.0,0.0,False,flat,,,320.8,78,-42.6,-64.9,https://www.openstreetmap.org/way/1326224053
+1512710105,,,yes,False,False,1,3.5,0.0,True,flat,,,129.4,78,-77.6,1.1,https://www.openstreetmap.org/way/1512710105
+1416570994,,,yes,False,False,3,10.0,0.0,False,flat,,,100.1,80,36.1,71.6,https://www.openstreetmap.org/way/1416570994
+1450216130,,,yes,False,False,3,10.0,0.0,False,flat,,,103.1,81,-15.3,79.2,https://www.openstreetmap.org/way/1450216130
+1416570996,,,yes,False,False,3,10.0,0.0,False,flat,,,100.3,87,53.6,68.8,https://www.openstreetmap.org/way/1416570996
+1548206883,,,yes,False,False,3,10.0,0.0,False,flat,,,221.5,87,-73.1,-48.0,https://www.openstreetmap.org/way/1548206883
+425529868,,Böyük Qala 9,yes,False,False,3,10.0,0.0,False,flat,,,186.8,88,-30.4,-82.4,https://www.openstreetmap.org/way/425529868
+1416581095,,,yes,False,False,3,10.0,0.0,False,flat,,,104.9,88,87.7,5.2,https://www.openstreetmap.org/way/1416581095
+1416570992,,,yes,False,False,3,10.0,0.0,False,flat,,,149.2,92,39.2,83.2,https://www.openstreetmap.org/way/1416570992
+1416570993,,,yes,False,False,3,10.0,0.0,False,flat,,,142.5,92,31.3,86.4,https://www.openstreetmap.org/way/1416570993
+1416581102,,,yes,False,False,3,10.0,0.0,False,flat,,,306.6,92,86.7,30.7,https://www.openstreetmap.org/way/1416581102
+299418024,Cümə Məscidi,,mosque,False,False,2,7.0,0.0,True,flat,,,443.3,94,36.4,-86.8,https://www.openstreetmap.org/way/299418024
+1416581098,,,yes,False,False,3,10.0,0.0,False,flat,,,116.2,94,93.8,7.8,https://www.openstreetmap.org/way/1416581098
+1512710106,,,yes,False,False,1,3.5,0.0,True,flat,,,180.8,95,-94.9,-3.2,https://www.openstreetmap.org/way/1512710106
+1416570995,,,yes,False,False,3,10.0,0.0,False,flat,,,194.1,97,52.4,81.2,https://www.openstreetmap.org/way/1416570995
+1450216132,,,yes,False,False,3,10.0,0.0,False,flat,,,108.4,97,-5.6,97.2,https://www.openstreetmap.org/way/1450216132
+1450216134,,,yes,False,False,3,10.0,0.0,False,flat,,,182.3,97,14.5,95.6,https://www.openstreetmap.org/way/1450216134
+1450216133,,,yes,False,False,3,10.0,0.0,False,flat,,,137.6,98,4.3,97.9,https://www.openstreetmap.org/way/1450216133
+822846455,,,retail,False,False,2,7.0,0.0,False,flat,,,554.0,99,99.3,-5.7,https://www.openstreetmap.org/way/822846455
+384285795,,56,commercial,False,False,3,10.0,0.0,False,flat,,,434.0,100,-95.9,-27.2,https://www.openstreetmap.org/way/384285795
+624702751,Chay Baghi 145,Böyük Qala Döngəsi 4 3,yes,False,False,3,10.0,0.0,False,flat,,,139.6,101,96.5,28.0,https://www.openstreetmap.org/way/624702751
+1450216131,,,yes,False,False,3,10.0,0.0,False,flat,,,26.1,102,-11.0,101.0,https://www.openstreetmap.org/way/1450216131
+1512710108,,,yes,False,False,1,3.5,0.0,True,flat,,,637.6,102,-94.1,39.7,https://www.openstreetmap.org/way/1512710108
+1326224088,,,hotel,False,False,3,10.0,0.0,False,flat,,,209.6,104,-23.2,101.6,https://www.openstreetmap.org/way/1326224088
+335253152,,,yes,False,False,3,10.0,0.0,False,flat,,,247.7,107,99.0,41.9,https://www.openstreetmap.org/way/335253152
+299418021,,59,apartments,False,False,2,7.0,0.0,True,flat,,,154.5,110,103.7,-37.4,https://www.openstreetmap.org/way/299418021
+1416581101,,,yes,False,False,3,10.0,0.0,False,flat,,,221.3,110,95.2,56.1,https://www.openstreetmap.org/way/1416581101
+1512710109,,,yes,False,False,1,3.5,0.0,True,flat,,,81.6,110,-108.7,-15.1,https://www.openstreetmap.org/way/1512710109
+1377688878,,,yes,False,False,3,10.0,0.0,False,flat,,,150.0,117,-2.4,116.5,https://www.openstreetmap.org/way/1377688878
+1325630870,,,yes,False,False,3,10.0,0.0,False,flat,,,327.3,121,-34.2,115.8,https://www.openstreetmap.org/way/1325630870
+1325630869,,,hotel,False,False,3,10.0,0.0,False,flat,,,117.6,123,-17.6,121.8,https://www.openstreetmap.org/way/1325630869
+1375870383,,,yes,False,False,3,10.0,0.0,False,flat,,,270.8,124,82.4,92.2,https://www.openstreetmap.org/way/1375870383
+1512710107,,,yes,False,False,1,3.5,0.0,True,flat,,,1236.6,125,-121.9,29.6,https://www.openstreetmap.org/way/1512710107
+1069051475,,,yes,False,False,2,7.0,0.0,True,flat,,,1393.3,127,84.5,-94.6,https://www.openstreetmap.org/way/1069051475
+1450216142,,,yes,False,False,3,10.0,0.0,False,flat,,,83.6,128,102.8,76.9,https://www.openstreetmap.org/way/1450216142
+1375870381,,,yes,False,False,3,10.0,0.0,False,flat,,,173.3,130,63.9,113.5,https://www.openstreetmap.org/way/1375870381
+1416581100,,,yes,False,False,3,10.0,0.0,False,flat,,,515.1,130,115.0,59.7,https://www.openstreetmap.org/way/1416581100
+1450216141,,,yes,False,False,3,10.0,0.0,False,flat,,,86.2,131,99.4,85.1,https://www.openstreetmap.org/way/1450216141
+1411050897,Small Caravanserai / Khan Caravanserai,,historic,False,False,1,3.5,0.0,True,flat,,,717.0,135,47.7,-126.1,https://www.openstreetmap.org/way/1411050897
+1450216128,,Mirzə Ələkbər Sabir küçəsi 6,yes,False,False,3,10.0,0.0,False,flat,,,63.0,136,62.8,120.2,https://www.openstreetmap.org/way/1450216128
+1512710110,,,yes,False,False,1,3.5,0.0,True,flat,,,382.2,136,-129.0,-41.6,https://www.openstreetmap.org/way/1512710110
+1377688877,,,yes,False,False,3,10.0,0.0,False,flat,,,580.5,137,13.6,136.1,https://www.openstreetmap.org/way/1377688877
+505549056,,,yes,False,False,3,10.0,0.0,False,flat,,,336.4,138,127.0,52.7,https://www.openstreetmap.org/way/505549056
+1375870385,,,yes,False,False,3,10.0,0.0,False,flat,,,704.2,138,81.3,111.3,https://www.openstreetmap.org/way/1375870385
+1351211977,,,yes,False,False,1,3.5,0.0,True,flat,,,104.9,140,-135.1,35.6,https://www.openstreetmap.org/way/1351211977
+1415024407,,,yes,False,False,3,10.0,0.0,False,flat,,,989.5,140,40.2,134.3,https://www.openstreetmap.org/way/1415024407
+1416581099,,,yes,False,False,3,10.0,0.0,False,flat,,,199.1,140,137.2,25.7,https://www.openstreetmap.org/way/1416581099
+299418022,Two‑Storeyed Caravanserai / Gasim bey Caravanserai,,yes,False,False,2,7.0,0.0,True,flat,,,681.1,141,126.3,-62.6,https://www.openstreetmap.org/way/299418022
+1548206882,,,yes,False,False,3,10.0,0.0,False,flat,,,290.8,142,-39.4,-135.9,https://www.openstreetmap.org/way/1548206882
+1450216140,,,yes,False,False,3,10.0,0.0,False,flat,,,81.5,143,106.9,95.6,https://www.openstreetmap.org/way/1450216140
+1311487146,Seyid Yəhya Bakuvinin türbəsi,,yes,False,False,3,10.0,0.0,False,flat,,,15.8,146,-141.5,-36.0,https://www.openstreetmap.org/way/1311487146
+1351211975,,,yes,False,False,1,3.5,0.0,True,flat,,,55.1,147,-140.6,41.9,https://www.openstreetmap.org/way/1351211975
+1450216139,,,yes,False,False,3,10.0,0.0,False,flat,,,152.9,147,117.0,88.5,https://www.openstreetmap.org/way/1450216139
+1311487140,Şirvanşahların yaşayış binası,,yes,False,False,4,13.0,0.0,True,many,,,921.5,148,-147.7,-2.8,https://www.openstreetmap.org/way/1311487140
+1351211978,,,yes,False,False,3,10.0,0.0,False,flat,,,60.1,148,-132.0,67.4,https://www.openstreetmap.org/way/1351211978
+1351211973,,,yes,False,False,1,3.5,0.0,True,flat,,,90.5,151,-139.3,59.3,https://www.openstreetmap.org/way/1351211973
+505550453,,Asəf Zeynallı küçəsi 20,apartments,False,False,2,7.0,0.0,True,flat,,,521.5,152,26.3,-149.9,https://www.openstreetmap.org/way/505550453
+1326224073,,Mirzə Mənsur küçəsi 35,yes,False,False,3,10.0,0.0,False,flat,,,162.1,153,-107.4,-109.1,https://www.openstreetmap.org/way/1326224073
+1414971921,,,yes,False,False,3,10.0,0.0,False,flat,,,87.9,153,71.9,135.1,https://www.openstreetmap.org/way/1414971921
+1351211976,,,yes,False,False,3,10.0,0.0,False,flat,,,24.8,156,-141.3,65.8,https://www.openstreetmap.org/way/1351211976
+1326224091,,98,yes,False,False,3,10.0,0.0,False,flat,,,55.8,160,-24.7,157.9,https://www.openstreetmap.org/way/1326224091
+1326224087,,10A,yes,False,False,3,10.0,0.0,False,flat,,,104.7,161,-72.7,143.3,https://www.openstreetmap.org/way/1326224087
+1326224052,,,yes,False,False,3,10.0,0.0,False,flat,,,70.9,162,-152.8,-53.8,https://www.openstreetmap.org/way/1326224052
+299418023,Seyid Murtuza Məscidi,,mosque,False,False,2,7.0,0.0,True,flat,,,174.6,163,10.0,-163.0,https://www.openstreetmap.org/way/299418023
+1326224092,,Mirzə Mənsur küçəsi 109,yes,False,False,3,10.0,0.0,False,flat,,,233.7,163,-12.4,162.2,https://www.openstreetmap.org/way/1326224092
+1416581097,,,yes,False,False,3,10.0,0.0,False,flat,,,205.1,163,142.1,79.2,https://www.openstreetmap.org/way/1416581097
+1311487144,Divanxana,,yes,False,False,3,10.0,0.0,False,flat,,,121.1,164,-161.7,25.5,https://www.openstreetmap.org/way/1311487144
+1326224049,,1-ci Qəsr döngəsi 38,yes,False,False,3,10.0,0.0,False,flat,,,187.6,165,-143.0,-83.0,https://www.openstreetmap.org/way/1326224049
+1450216137,,,yes,False,False,3,10.0,0.0,False,flat,,,264.0,165,116.2,117.4,https://www.openstreetmap.org/way/1450216137
+-398014000,Bukhara Caravanserai,,historic,False,False,2,7.0,0.0,True,flat,,,649.5,165,152.4,62.6,https://www.openstreetmap.org/relation/3980140
+1325630834,Xidir Mescidi,,mosque,False,False,3,10.0,0.0,False,flat,,,64.3,166,-83.6,-143.9,https://www.openstreetmap.org/way/1325630834
+1311487151,,,yes,False,False,3,10.0,0.0,False,flat,,,198.4,167,-164.7,29.0,https://www.openstreetmap.org/way/1311487151
+1326224085,,Mirzə Ələkbər Sabir  küçəsi 11,yes,False,False,3,10.0,0.0,False,flat,,,204.6,167,32.4,163.9,https://www.openstreetmap.org/way/1326224085
+1326224090,,Mirzə Mənsur küçəsi 90,yes,False,False,3,10.0,0.0,False,flat,,,222.8,167,19.3,165.6,https://www.openstreetmap.org/way/1326224090
+1450216138,,,yes,False,False,3,10.0,0.0,False,flat,,,318.1,167,133.6,99.8,https://www.openstreetmap.org/way/1450216138
+1326224072,,Mirzə Mənsur küçəsi 35,yes,False,False,3,10.0,0.0,False,flat,,,152.6,168,-113.7,-123.4,https://www.openstreetmap.org/way/1326224072
+1326224050,,1-ci Qəsr döngəsi 40,yes,False,False,3,10.0,0.0,False,flat,,,222.1,169,-153.9,-69.6,https://www.openstreetmap.org/way/1326224050
+1351211974,,,yes,False,False,1,3.5,0.0,True,flat,,,457.0,169,-161.7,48.1,https://www.openstreetmap.org/way/1351211974
+465003806,,Neftçilər pr. 89,yes,False,False,3,10.0,0.0,False,flat,,,1573.0,170,94.1,-141.8,https://www.openstreetmap.org/way/465003806
+418164347,Qız Qalası,,yes,True,False,10,29.5,0.0,True,flat,,,211.9,171,171.4,-6.0,https://www.openstreetmap.org/way/418164347
+299418016,Qız Qalası,,yes,False,True,9,28.0,0.0,True,flat,,,257.5,172,172.1,-6.2,https://www.openstreetmap.org/way/299418016
+505549936,,,apartments,False,False,2,7.0,0.0,True,flat,,,1996.7,173,84.2,151.5,https://www.openstreetmap.org/way/505549936
+1416581096,,,yes,False,False,3,10.0,0.0,False,flat,,,133.7,173,150.4,85.0,https://www.openstreetmap.org/way/1416581096
+1326224048,,1-ci Qəsr döngəsi 36,yes,False,False,3,10.0,0.0,False,flat,,,55.1,174,-149.4,-89.9,https://www.openstreetmap.org/way/1326224048
+1548206869,,,yes,False,False,3,10.0,0.0,False,flat,,,461.3,175,-59.4,-164.2,https://www.openstreetmap.org/way/1548206869
+1326224071,,Mirzə Mənsur küçəsi 31,yes,False,False,3,10.0,0.0,False,flat,,,125.3,176,-123.7,-125.1,https://www.openstreetmap.org/way/1326224071
+1326224089,,Mirzə Ələkbər Sabir  küçəsi 13,yes,False,False,3,10.0,0.0,False,flat,,,123.3,176,37.8,172.1,https://www.openstreetmap.org/way/1326224089
+1326224095,,Mirzə Mənsur küçəsi 111,yes,False,False,3,10.0,0.0,False,flat,,,131.6,176,-15.9,175.7,https://www.openstreetmap.org/way/1326224095
+152191301,,Neftçilər pr. 91,yes,False,False,3,10.0,0.0,False,flat,,,1795.7,177,133.2,-116.8,https://www.openstreetmap.org/way/152191301
+1325630835,,32,yes,False,False,3,10.0,0.0,False,flat,,,207.6,177,-145.3,-100.7,https://www.openstreetmap.org/way/1325630835
+1326224093,,Mirzə Mənsur küçəsi 96,yes,False,False,3,10.0,0.0,False,flat,,,241.9,177,12.4,176.9,https://www.openstreetmap.org/way/1326224093
+1351211981,,,yes,False,False,1,3.5,0.0,True,flat,,,418.1,177,-162.2,70.3,https://www.openstreetmap.org/way/1351211981
+1450216136,,,yes,False,False,3,10.0,0.0,False,flat,,,216.4,179,117.7,134.6,https://www.openstreetmap.org/way/1450216136
+447360329,,,yes,False,False,3,10.0,0.0,False,flat,,,196.2,180,174.3,-45.4,https://www.openstreetmap.org/way/447360329
+1326224029,,Mirzə Mənsur küçəsi 29,yes,False,False,3,10.0,0.0,False,flat,,,99.8,181,-130.3,-125.0,https://www.openstreetmap.org/way/1326224029
+1377688879,Old City INN,Kiçik Qala 10,hotel,False,False,5,16.0,0.0,True,flat,,,89.5,181,-90.7,156.5,https://www.openstreetmap.org/way/1377688879
+1548206873,,,yes,False,False,3,10.0,0.0,False,flat,,,168.8,181,-105.4,-147.3,https://www.openstreetmap.org/way/1548206873
+152191287,,Neftçilər pr. 7,yes,False,False,3,10.0,0.0,False,flat,,,1103.2,183,54.4,-174.6,https://www.openstreetmap.org/way/152191287
+1326224028,,,yes,False,False,3,10.0,0.0,False,flat,,,322.4,183,-140.4,-117.1,https://www.openstreetmap.org/way/1326224028
+1326224086,,Mirzə Ələkbər Sabir 15,yes,False,False,3,10.0,0.0,False,flat,,,227.0,184,31.0,181.8,https://www.openstreetmap.org/way/1326224086
+1325630830,,Asəf Zeynallı küçəsi 16,yes,False,False,3,10.0,0.0,False,flat,,,291.6,185,-25.3,-183.0,https://www.openstreetmap.org/way/1325630830
+1351211980,,,yes,False,False,1,3.5,0.0,True,flat,,,78.1,185,-164.7,85.2,https://www.openstreetmap.org/way/1351211980
+152191309,,Neftçilər pr. 93,yes,False,False,3,10.0,0.0,False,flat,,,553.8,186,168.0,-80.6,https://www.openstreetmap.org/way/152191309
+299450765,Şah məscidi,,mosque,False,False,2,7.0,0.0,True,flat,,,138.5,188,-187.0,-14.3,https://www.openstreetmap.org/way/299450765
+1450216135,,,yes,False,False,3,10.0,0.0,False,flat,,,222.2,188,134.9,131.4,https://www.openstreetmap.org/way/1450216135
+1512710111,,,yes,False,False,1,3.5,0.0,True,flat,,,1061.4,188,-182.6,-45.0,https://www.openstreetmap.org/way/1512710111
+1548206872,,,yes,False,False,3,10.0,0.0,False,flat,,,167.9,188,-120.4,-144.3,https://www.openstreetmap.org/way/1548206872
+1326224094,,Mirzə Mənsur küçəsi 113,yes,False,False,3,10.0,0.0,False,flat,,,105.6,189,-8.2,188.5,https://www.openstreetmap.org/way/1326224094
+-2057392101,Natavan hotel,,hotel,False,False,4,13.0,0.0,True,flat,,,114.1,191,-168.7,-89.6,https://www.openstreetmap.org/relation/20573921
+1326224099,,,yes,False,False,3,10.0,0.0,False,flat,,,99.5,195,-54.5,187.2,https://www.openstreetmap.org/way/1326224099
+1326224100,,,yes,False,False,3,10.0,0.0,False,flat,,,57.3,195,-62.9,184.5,https://www.openstreetmap.org/way/1326224100
+1351211979,,,yes,False,False,1,3.5,0.0,True,flat,,,164.5,196,-177.4,82.9,https://www.openstreetmap.org/way/1351211979
+1415024408,,,yes,False,False,3,10.0,0.0,False,flat,,,872.8,196,19.6,195.0,https://www.openstreetmap.org/way/1415024408
+1548206880,,,yes,False,False,3,10.0,0.0,False,flat,,,191.1,197,-74.2,-182.5,https://www.openstreetmap.org/way/1548206880
+1326224042,,,yes,False,False,3,10.0,0.0,False,flat,,,37.2,198,-133.7,-146.2,https://www.openstreetmap.org/way/1326224042
+1326224045,,,hotel,False,False,3,10.0,0.0,False,flat,,,304.7,198,-166.9,-105.9,https://www.openstreetmap.org/way/1326224045
+1378423611,,,yes,False,False,3,10.0,0.0,False,flat,,,412.3,198,122.7,154.8,https://www.openstreetmap.org/way/1378423611
+299450010,Multani Karvansaray,,historic,False,False,2,7.0,0.0,True,flat,,,456.3,199,182.0,79.6,https://www.openstreetmap.org/way/299450010
+505556322,,Qüllə küçəsi 18,apartments,False,False,5,16.0,0.0,False,flat,,,483.8,199,159.4,118.5,https://www.openstreetmap.org/way/505556322
+-2057392100,Natavan hotel,,hotel,False,False,4,13.0,0.0,True,flat,,,243.7,199,-181.3,-82.2,https://www.openstreetmap.org/relation/20573921
+1325630879,,1-ci Qəsr döngəsi 60,yes,False,False,1,3.5,0.0,True,flat,,,105.8,200,-192.8,-51.1,https://www.openstreetmap.org/way/1325630879
+299450764,Şirvanşahlar ailə türbəsi,,yes,False,False,2,7.0,0.0,True,flat,,,139.7,201,-200.5,0.8,https://www.openstreetmap.org/way/299450764
+1548206870,,,yes,False,False,3,10.0,0.0,False,flat,,,262.0,201,-61.8,-191.5,https://www.openstreetmap.org/way/1548206870
+1326224069,,Mirzə Mənsur küçəsi 17,yes,False,False,3,10.0,0.0,False,flat,,,54.3,203,-137.3,-149.4,https://www.openstreetmap.org/way/1326224069
+1325630856,,,yes,False,False,1,3.5,0.0,True,flat,,,197.6,204,-178.2,99.0,https://www.openstreetmap.org/way/1325630856
+1326224041,,Mirzə Mənsur küçəsi 23,yes,False,False,3,10.0,0.0,False,flat,,,37.0,205,-133.2,-155.2,https://www.openstreetmap.org/way/1326224041
+1326224051,,1-ci Qəsr döngəsi 66,yes,False,False,1,3.5,0.0,True,flat,,,141.9,205,-200.8,-42.2,https://www.openstreetmap.org/way/1326224051
+1326224070,,2-ci Qəsr döngəsi 4,yes,False,False,3,10.0,0.0,False,flat,,,94.5,205,-149.3,-141.0,https://www.openstreetmap.org/way/1326224070
+1326224097,,,yes,False,False,3,10.0,0.0,False,flat,,,74.4,205,-59.6,196.1,https://www.openstreetmap.org/way/1326224097
+1326224096,,,yes,False,False,3,10.0,0.0,False,flat,,,162.0,206,-51.1,199.2,https://www.openstreetmap.org/way/1326224096
+1326224098,,,yes,False,False,3,10.0,0.0,False,flat,,,51.6,206,-74.6,191.9,https://www.openstreetmap.org/way/1326224098
+1326224101,,,yes,False,False,3,10.0,0.0,False,flat,,,44.1,206,-66.3,194.8,https://www.openstreetmap.org/way/1326224101
+1326224025,,1-ci Qəsr döngəsi 28,yes,False,False,3,10.0,0.0,False,flat,,,53.9,207,-156.9,-135.4,https://www.openstreetmap.org/way/1326224025
+1325630863,,Kiçik Qala küçəsi 98,yes,False,False,3,10.0,0.0,False,flat,,,237.6,208,-98.1,183.4,https://www.openstreetmap.org/way/1325630863
+1325630878,,,hotel,False,False,3,10.0,0.0,False,flat,,,143.1,208,-196.1,-70.5,https://www.openstreetmap.org/way/1325630878
+1326224043,,,hotel,False,False,3,10.0,0.0,False,flat,,,99.2,208,-184.0,-97.4,https://www.openstreetmap.org/way/1326224043
+1326224079,,Kiçik Qala küçəsi 90,yes,False,False,3,10.0,0.0,False,flat,,,145.7,208,-132.1,160.7,https://www.openstreetmap.org/way/1326224079
+1326224081,,,yes,False,False,3,10.0,0.0,False,flat,,,158.3,208,-106.9,178.6,https://www.openstreetmap.org/way/1326224081
+1326224044,,,hotel,False,False,3,10.0,0.0,False,flat,,,68.7,209,-179.3,-107.0,https://www.openstreetmap.org/way/1326224044
+1326224078,,Kiçik Qala küçəsi 92,yes,False,False,3,10.0,0.0,False,flat,,,233.7,209,-125.4,167.2,https://www.openstreetmap.org/way/1326224078
+1325630857,,Kiçik Qala küçəsi 82,yes,False,False,3,10.0,0.0,False,flat,,,165.6,210,-163.5,131.4,https://www.openstreetmap.org/way/1325630857
+1325630876,,1-ci Qəsr döngəsi 58,yes,False,False,1,3.5,0.0,True,flat,,,128.0,210,-201.1,-59.5,https://www.openstreetmap.org/way/1325630876
+1326224040,,Mirzə Mənsur küçəsi 20,yes,False,False,3,10.0,0.0,False,flat,,,56.0,210,-139.8,-156.4,https://www.openstreetmap.org/way/1326224040
+1326224074,,1-ci Qəsr döngəsi 68,yes,False,False,1,3.5,0.0,True,flat,,,52.6,212,-208.4,-37.7,https://www.openstreetmap.org/way/1326224074
+1326224080,,Kiçik Qala küçəsi 88,yes,False,False,3,10.0,0.0,False,flat,,,70.7,212,-145.2,154.9,https://www.openstreetmap.org/way/1326224080
+1377852179,,,yes,False,False,3,10.0,0.0,False,flat,,,113.9,212,-210.6,20.3,https://www.openstreetmap.org/way/1377852179
+1325630864,,,yes,False,False,3,10.0,0.0,False,flat,,,113.2,213,-87.1,194.3,https://www.openstreetmap.org/way/1325630864
+1325630886,,1-ci Qəsr döngəsi 29,yes,False,False,3,10.0,0.0,False,flat,,,84.5,213,-167.8,-130.4,https://www.openstreetmap.org/way/1325630886
+1548206871,,,yes,False,False,3,10.0,0.0,False,flat,,,248.2,213,-57.3,-205.5,https://www.openstreetmap.org/way/1548206871
+1326224076,,,yes,False,False,1,3.5,0.0,True,flat,,,36.3,214,-212.2,-24.0,https://www.openstreetmap.org/way/1326224076
+1326224082,,,yes,False,False,3,10.0,0.0,False,flat,,,146.9,214,-72.5,201.8,https://www.openstreetmap.org/way/1326224082
+1326224026,,1-ci Qəsr döngəsi 26,yes,False,False,3,10.0,0.0,False,flat,,,122.1,215,-155.6,-148.0,https://www.openstreetmap.org/way/1326224026
+505549662,,Böyük Qala küçəsi 47,hotel,False,False,2,7.0,0.0,True,flat,,,1231.4,216,67.7,204.9,https://www.openstreetmap.org/way/505549662
+1325630845,,1-ci Qəsr döngəsi 27,yes,False,False,3,10.0,0.0,False,flat,,,54.9,216,-167.0,-136.9,https://www.openstreetmap.org/way/1325630845
+1326224039,,,yes,False,False,3,10.0,0.0,False,flat,,,37.4,216,-145.7,-160.0,https://www.openstreetmap.org/way/1326224039
+1548206879,,,yes,False,False,3,10.0,0.0,False,flat,,,228.9,216,-86.7,-198.0,https://www.openstreetmap.org/way/1548206879
+1325630871,,1-ci Qəsr döngəsi 45,yes,False,False,3,10.0,0.0,False,flat,,,37.8,217,-204.6,-73.3,https://www.openstreetmap.org/way/1325630871
+1326224075,,1-ci Qəsr döngəsi 70,yes,False,False,1,3.5,0.0,True,flat,,,65.1,217,-214.9,-28.6,https://www.openstreetmap.org/way/1326224075
+1325630884,,1-ci Qəsr döngəsi 53,yes,False,False,3,10.0,0.0,False,flat,,,13.3,218,-210.2,-56.2,https://www.openstreetmap.org/way/1325630884
+1326224037,,Mirzə Mənsur küçəsi 9,yes,False,False,3,10.0,0.0,False,flat,,,75.2,219,-139.6,-168.5,https://www.openstreetmap.org/way/1326224037
+152191374,,Neftçilər prospekti 103,yes,False,False,3,10.0,0.0,False,flat,,,484.0,220,219.6,14.9,https://www.openstreetmap.org/way/152191374
+279589354,,Neftçilər pr. 5,yes,False,False,3,10.0,0.0,False,flat,,,1721.0,221,15.0,-220.5,https://www.openstreetmap.org/way/279589354
+1325630873,,1-ci Qəsr döngəsi 47,yes,False,False,3,10.0,0.0,False,flat,,,51.4,221,-210.0,-69.4,https://www.openstreetmap.org/way/1325630873
+1325630880,,1-ci Qəsr döngəsi 49,yes,False,False,3,10.0,0.0,False,flat,,,92.2,221,-212.6,-61.9,https://www.openstreetmap.org/way/1325630880
+1325630887,,1-ci Qəsr döngəsi 31,yes,False,False,3,10.0,0.0,False,flat,,,149.6,221,-180.2,-127.2,https://www.openstreetmap.org/way/1325630887
+1548206874,,,yes,False,False,3,10.0,0.0,False,flat,,,264.9,221,-112.8,-189.5,https://www.openstreetmap.org/way/1548206874
+1325630881,,,yes,False,False,1,3.5,0.0,True,flat,,,95.1,222,-217.6,-42.0,https://www.openstreetmap.org/way/1325630881
+1326224027,,1-ci Qəsr döngəsi 22,yes,False,False,3,10.0,0.0,False,flat,,,105.7,222,-155.7,-157.6,https://www.openstreetmap.org/way/1326224027
+1326224083,,,yes,False,False,3,10.0,0.0,False,flat,,,144.5,222,-50.7,215.8,https://www.openstreetmap.org/way/1326224083
+1414972270,,,yes,False,False,2,7.0,0.0,True,flat,,,146.2,223,51.2,217.0,https://www.openstreetmap.org/way/1414972270
+1325630865,,Kiçik Qala küçəsi 106,yes,False,False,3,10.0,0.0,False,flat,,,57.4,224,-67.3,213.3,https://www.openstreetmap.org/way/1325630865
+1325630872,,İlyas Əfəndiyev küçəsi 7,yes,False,False,3,10.0,0.0,False,flat,,,73.8,224,-209.5,-79.2,https://www.openstreetmap.org/way/1325630872
+1415261663,,,yes,False,False,3,10.0,0.0,False,flat,,,144.7,224,21.5,222.5,https://www.openstreetmap.org/way/1415261663
+1325630882,,,yes,False,False,1,3.5,0.0,True,flat,,,53.7,225,-218.1,-54.4,https://www.openstreetmap.org/way/1325630882
+1325630859,,28,yes,False,False,3,10.0,0.0,False,flat,,,133.4,226,36.2,223.6,https://www.openstreetmap.org/way/1325630859
+1325630875,,1-ci Qəsr döngəsi 57,yes,False,False,1,3.5,0.0,True,flat,,,59.7,226,-222.9,-35.5,https://www.openstreetmap.org/way/1325630875
+1325630843,,1-ci Qəsr döngəsi 25,yes,False,False,3,10.0,0.0,False,flat,,,45.4,228,-169.7,-152.7,https://www.openstreetmap.org/way/1325630843
+1325630844,,Mirzə Mənsur küçəsi 5,yes,False,False,3,10.0,0.0,False,flat,,,120.7,228,-177.0,-143.6,https://www.openstreetmap.org/way/1325630844
+1415261664,,,yes,False,False,3,10.0,0.0,False,flat,,,155.3,229,14.8,228.7,https://www.openstreetmap.org/way/1415261664
+1325630854,,İlyas Əfəndiyev küçəsi 10,yes,False,False,3,10.0,0.0,False,flat,,,75.3,230,-210.5,-92.1,https://www.openstreetmap.org/way/1325630854
+1325630874,,,yes,False,False,1,3.5,0.0,True,flat,,,48.4,230,-225.4,-47.4,https://www.openstreetmap.org/way/1325630874
+1325630855,,İlyas Əfəndiyev küçəsi 5,yes,False,False,3,10.0,0.0,False,flat,,,141.1,231,-218.4,-73.6,https://www.openstreetmap.org/way/1325630855
+1325630867,,Kiçik Qala küçəsi 108,yes,False,False,3,10.0,0.0,False,flat,,,164.5,231,-51.6,225.3,https://www.openstreetmap.org/way/1325630867
+1326224031,,,yes,False,False,3,10.0,0.0,False,flat,,,58.0,231,-155.0,-170.9,https://www.openstreetmap.org/way/1326224031
+464944957,,Neftçilər prospekti 105,apartments,False,False,5,16.0,0.0,False,flat,,,428.0,232,227.8,41.7,https://www.openstreetmap.org/way/464944957
+1325630810,,1-ci Qəsr döngəsi 35,yes,False,False,3,10.0,0.0,False,flat,,,298.7,232,-198.0,-121.7,https://www.openstreetmap.org/way/1325630810
+1326224032,,,yes,False,False,3,10.0,0.0,False,flat,,,85.8,232,-146.0,-179.8,https://www.openstreetmap.org/way/1326224032
+1325630811,,1-ci Qəsr döngəsi 39,yes,False,False,3,10.0,0.0,False,flat,,,115.2,233,-207.0,-107.2,https://www.openstreetmap.org/way/1325630811
+1326224030,,1-ci Qəsr döngəsi 20,yes,False,False,3,10.0,0.0,False,flat,,,42.4,233,-159.5,-170.1,https://www.openstreetmap.org/way/1326224030
+1326224084,,Kiçik Qala küçəsi 110,yes,False,False,2,7.0,0.0,True,flat,,,636.4,233,-23.4,231.7,https://www.openstreetmap.org/way/1326224084
+1548206878,,,yes,False,False,3,10.0,0.0,False,flat,,,94.4,233,-99.0,-210.5,https://www.openstreetmap.org/way/1548206878
+1326224077,,,yes,False,False,3,10.0,0.0,False,flat,,,351.3,234,-228.6,51.0,https://www.openstreetmap.org/way/1326224077
+1325630825,,İlyas Əfəndiyev küçəsi 8,yes,False,False,3,10.0,0.0,False,flat,,,52.7,235,-216.7,-90.9,https://www.openstreetmap.org/way/1325630825
+1326224033,,1-ci Qəsr döngəsi 18,yes,False,False,3,10.0,0.0,False,flat,,,35.7,235,-154.4,-177.6,https://www.openstreetmap.org/way/1326224033
+1325630822,,İlyas Əfəndiyev küçəsi 3,yes,False,False,3,10.0,0.0,False,flat,,,247.3,236,-227.0,-65.0,https://www.openstreetmap.org/way/1325630822
+1325630853,,1-ci Qəsr döngəsi 29,yes,False,False,3,10.0,0.0,False,flat,,,61.9,236,-188.9,-141.5,https://www.openstreetmap.org/way/1325630853
+1326224034,,,yes,False,False,3,10.0,0.0,False,flat,,,65.6,236,-150.2,-182.4,https://www.openstreetmap.org/way/1326224034
+1377852174,,Böyük Qala küçəsi 50,yes,False,False,1,3.5,0.0,True,flat,,,64.9,236,-234.0,-31.3,https://www.openstreetmap.org/way/1377852174
+1325630808,,,yes,False,False,3,10.0,0.0,False,flat,,,64.0,239,-208.5,-117.1,https://www.openstreetmap.org/way/1325630808
+1325630842,,Mirzə Mənsur küçəsi 7,yes,False,False,3,10.0,0.0,False,flat,,,200.2,239,-180.0,-157.2,https://www.openstreetmap.org/way/1325630842
+1325630847,,1-ci Qəsr döngəsi 33,yes,False,False,3,10.0,0.0,False,flat,,,73.9,239,-199.2,-132.6,https://www.openstreetmap.org/way/1325630847
+1415261665,,,yes,False,False,3,10.0,0.0,False,flat,,,303.8,239,34.0,236.4,https://www.openstreetmap.org/way/1415261665
+1326224035,,,yes,False,False,3,10.0,0.0,False,flat,,,84.4,240,-147.1,-190.2,https://www.openstreetmap.org/way/1326224035
+152191393,,,apartments,False,False,4,13.0,0.0,True,flat,,,730.5,241,226.1,84.2,https://www.openstreetmap.org/way/152191393
+1325630866,,Kiçik Qala küçəsi 118,yes,False,False,3,10.0,0.0,False,flat,,,50.6,242,-9.1,242.3,https://www.openstreetmap.org/way/1325630866
+1548206876,,,yes,False,False,3,10.0,0.0,False,flat,,,63.6,242,-91.7,-224.1,https://www.openstreetmap.org/way/1548206876
+809349520,,,yes,False,False,3,10.0,0.0,True,flat,,,343.9,243,-36.0,-240.1,https://www.openstreetmap.org/way/809349520
+1325630823,,,yes,False,False,1,3.5,0.0,True,flat,,,165.8,243,-235.8,-58.9,https://www.openstreetmap.org/way/1325630823
+1325630824,,İlyas Əfəndiyev küçəsi 6,yes,False,False,3,10.0,0.0,False,flat,,,53.3,243,-226.1,-88.1,https://www.openstreetmap.org/way/1325630824
+1325630852,,,yes,False,False,3,10.0,0.0,False,flat,,,78.7,243,-198.2,-140.6,https://www.openstreetmap.org/way/1325630852
+1326224058,,1-ci Qəsr döngəsi 23,yes,False,False,3,10.0,0.0,False,flat,,,121.4,243,-170.7,-172.7,https://www.openstreetmap.org/way/1326224058
+1415261666,,,yes,False,False,3,10.0,0.0,False,flat,,,623.4,243,16.3,242.0,https://www.openstreetmap.org/way/1415261666
+1450216143,,,yes,False,False,3,10.0,0.0,False,flat,,,118.7,243,163.3,180.4,https://www.openstreetmap.org/way/1450216143
+1325630838,,4-cü Kiçik Qala döngəsi 10,yes,False,False,3,10.0,0.0,False,flat,,,78.7,244,-207.9,-126.8,https://www.openstreetmap.org/way/1325630838
+809349515,Baku Khans' Palace,,yes,False,False,2,7.0,0.0,True,flat,,,528.5,245,131.8,206.9,https://www.openstreetmap.org/way/809349515
+1325630860,,,yes,False,False,2,7.0,0.0,True,flat,,,281.1,245,60.0,237.8,https://www.openstreetmap.org/way/1325630860
+1325630820,,,yes,False,False,3,10.0,0.0,False,flat,,,116.6,246,-219.5,-111.8,https://www.openstreetmap.org/way/1325630820
+1326224036,,,yes,False,False,3,10.0,0.0,False,flat,,,115.3,246,-139.9,-202.1,https://www.openstreetmap.org/way/1326224036
+1325630818,,,yes,False,False,3,10.0,0.0,False,flat,,,121.3,247,-225.6,-99.4,https://www.openstreetmap.org/way/1325630818
+1326224059,,1-ci Qəsr döngəsi 21,yes,False,False,3,10.0,0.0,False,flat,,,89.7,247,-167.0,-182.5,https://www.openstreetmap.org/way/1326224059
+1377852177,,,yes,False,False,3,10.0,0.0,False,flat,,,243.3,247,-245.8,22.5,https://www.openstreetmap.org/way/1377852177
+1326224038,,Mirzə Mənsur küçəsi 6,yes,False,False,3,10.0,0.0,False,flat,,,69.6,248,-180.0,-171.0,https://www.openstreetmap.org/way/1326224038
+299424044,,,apartments,False,False,5,16.0,0.0,True,flat,,,603.3,249,213.7,127.6,https://www.openstreetmap.org/way/299424044
+1325630849,,,yes,False,False,3,10.0,0.0,False,flat,,,62.7,250,-210.3,-134.5,https://www.openstreetmap.org/way/1325630849
+1325630851,,,yes,False,False,3,10.0,0.0,False,flat,,,45.2,251,-203.4,-146.8,https://www.openstreetmap.org/way/1325630851
+1548206875,,,yes,False,False,3,10.0,0.0,False,flat,,,391.3,251,-108.4,-226.9,https://www.openstreetmap.org/way/1548206875
+1325630816,,Kiçik Qala küçəsi 32,yes,False,False,3,10.0,0.0,False,flat,,,116.4,252,-236.5,-86.2,https://www.openstreetmap.org/way/1325630816
+1548206877,,,yes,False,False,3,10.0,0.0,False,flat,,,277.7,252,-87.6,-236.3,https://www.openstreetmap.org/way/1548206877
+1326224063,,1-ci Qəsr döngəsi 15,yes,False,False,3,10.0,0.0,False,flat,,,198.8,253,-160.3,-195.9,https://www.openstreetmap.org/way/1326224063
+1325630840,,Mirzə Mənsur küçəsi 3,yes,False,False,3,10.0,0.0,False,flat,,,206.3,254,-197.9,-158.9,https://www.openstreetmap.org/way/1325630840
+1325630817,,Kiçik Qala küçəsi 30,yes,False,False,3,10.0,0.0,False,flat,,,136.9,255,-236.2,-95.0,https://www.openstreetmap.org/way/1325630817
+1325630850,,2-cu Kiçik Qala döngəsi 30,yes,False,False,3,10.0,0.0,False,flat,,,133.6,255,-209.7,-145.9,https://www.openstreetmap.org/way/1325630850
+1325630821,,,yes,False,False,3,10.0,0.0,False,flat,,,125.6,256,-246.4,-70.2,https://www.openstreetmap.org/way/1325630821
+299424043,,,apartments,False,False,4,13.0,0.0,True,flat,,,206.2,257,210.5,147.9,https://www.openstreetmap.org/way/299424043
+1326224065,,1-ci Qəsr döngəsi 19,yes,False,False,3,10.0,0.0,False,flat,,,110.0,257,-174.3,-188.9,https://www.openstreetmap.org/way/1326224065
+1325630862,,Kiçik Qala küçəsi 128,yes,False,False,2,7.0,0.0,True,flat,,,99.2,258,60.0,251.4,https://www.openstreetmap.org/way/1325630862
+299424045,,,yes,False,False,3,10.0,0.0,True,flat,,,301.5,259,202.2,161.3,https://www.openstreetmap.org/way/299424045
+1325630861,,,yes,False,False,2,7.0,0.0,True,flat,,,339.0,259,84.7,244.5,https://www.openstreetmap.org/way/1325630861
+1325630819,,Kiçik Qala küçəsi 28,yes,False,False,3,10.0,0.0,False,flat,,,71.2,260,-237.6,-106.7,https://www.openstreetmap.org/way/1325630819
+1415261667,,,yes,False,False,3,10.0,0.0,False,flat,,,190.6,260,37.2,257.1,https://www.openstreetmap.org/way/1415261667
+1325630809,,Kiçik Qala küçəsi 26,yes,False,False,3,10.0,0.0,False,flat,,,105.4,261,-234.8,-114.6,https://www.openstreetmap.org/way/1325630809
+1326224062,,1-ci Qəsr döngəsi 11,yes,False,False,3,10.0,0.0,False,flat,,,113.0,261,-152.6,-211.2,https://www.openstreetmap.org/way/1326224062
+153876715,Azərbaycan Milli Elmlər Akademiyası Rəyasət Heyəti,İstiqlaliyyət küçəsi 10,yes,False,False,4,13.0,0.0,True,flat,,,2087.3,262,-112.7,236.7,https://www.openstreetmap.org/way/153876715
+1325630812,,Kiçik Qala küçəsi 24,yes,False,False,3,10.0,0.0,False,flat,,,170.2,263,-227.8,-130.5,https://www.openstreetmap.org/way/1325630812
+1326224064,,1-ci Qəsr döngəsi 17,yes,False,False,3,10.0,0.0,False,flat,,,143.7,263,-171.6,-198.9,https://www.openstreetmap.org/way/1326224064
+1414741412,,,yes,False,False,2,7.0,0.0,True,flat,,,38.7,263,2.4,262.8,https://www.openstreetmap.org/way/1414741412
+1548206881,,,yes,False,False,3,10.0,0.0,False,flat,,,429.2,263,-65.2,-254.3,https://www.openstreetmap.org/way/1548206881
+1325630848,,2-cu Kiçik Qala döngəsi 22,yes,False,False,3,10.0,0.0,False,flat,,,110.0,264,-210.4,-159.3,https://www.openstreetmap.org/way/1325630848
+1502989779,,,yes,False,False,3,10.0,0.0,True,flat,,,219.6,265,-5.2,265.3,https://www.openstreetmap.org/way/1502989779
+1325630814,,Kiçik Qala küçəsi 22,yes,False,False,3,10.0,0.0,False,flat,,,128.8,267,-225.7,-143.4,https://www.openstreetmap.org/way/1325630814
+1325630831,,Vəli Məmmədov küçəsi 1,yes,False,False,3,10.0,0.0,False,flat,,,238.1,267,-102.0,-247.1,https://www.openstreetmap.org/way/1325630831
+1326224067,,1-ci Qəsr döngəsi 9,yes,False,False,3,10.0,0.0,False,flat,,,70.7,268,-150.4,-221.8,https://www.openstreetmap.org/way/1326224067
+1326224061,,1-ci Qəsr döngəsi 13,yes,False,False,3,10.0,0.0,False,flat,,,191.5,269,-166.3,-210.9,https://www.openstreetmap.org/way/1326224061
+152110154,,,yes,False,False,3,10.0,0.0,False,flat,,,262.0,270,-239.0,125.6,https://www.openstreetmap.org/way/152110154
+177288016,,,hotel,False,False,3,10.0,0.0,False,flat,,,74.9,270,-138.1,-231.6,https://www.openstreetmap.org/way/177288016
+1325630839,,2-cu Kiçik Qala döngəsi 20,yes,False,False,3,10.0,0.0,False,flat,,,46.0,270,-208.3,-171.7,https://www.openstreetmap.org/way/1325630839
+1414741411,,,yes,False,False,2,7.0,0.0,True,flat,,,80.8,270,14.8,269.8,https://www.openstreetmap.org/way/1414741411
+1326224055,,2-ci Kiçik Qala döngəsi 16,yes,False,False,3,10.0,0.0,False,flat,,,54.3,271,-201.4,-180.6,https://www.openstreetmap.org/way/1326224055
+177288013,,,yes,False,False,3,10.0,0.0,False,flat,,,65.8,272,-132.2,-237.5,https://www.openstreetmap.org/way/177288013
+1326224054,,2-ci Kiçik Qala döngəsi 18,yes,False,False,3,10.0,0.0,False,flat,,,40.3,272,-207.2,-176.2,https://www.openstreetmap.org/way/1326224054
+177288014,,,yes,False,False,3,10.0,0.0,False,flat,,,35.3,273,-138.2,-235.9,https://www.openstreetmap.org/way/177288014
+1425684009,,,yes,False,False,2,7.0,0.0,True,flat,,,214.5,273,167.4,215.8,https://www.openstreetmap.org/way/1425684009
+1325630815,,,yes,False,False,3,10.0,0.0,False,flat,,,220.8,274,-227.4,-153.5,https://www.openstreetmap.org/way/1325630815
+1326224066,,2-ci Kiçik Qala döngəsi 8,yes,False,False,3,10.0,0.0,False,flat,,,125.0,274,-186.6,-200.2,https://www.openstreetmap.org/way/1326224066
+1326224056,,2-ci Kiçik Qala döngəsi 10,yes,False,False,3,10.0,0.0,False,flat,,,80.0,275,-194.4,-194.0,https://www.openstreetmap.org/way/1326224056
+1414741410,,,yes,False,False,2,7.0,0.0,True,flat,,,82.9,275,25.1,274.2,https://www.openstreetmap.org/way/1414741410
+153876684,Məhəmməd Füzuli adına Əlyazmalar İnstitutu,İstiqlaliyyət küç. 26,yes,False,False,4,13.0,0.0,True,flat,,,1817.5,276,-170.8,216.9,https://www.openstreetmap.org/way/153876684
+177288012,,,yes,False,False,3,10.0,0.0,False,flat,,,17.3,276,-144.6,-235.1,https://www.openstreetmap.org/way/177288012
+1325630827,,2-cu Kiçik Qala döngəsi 4,yes,False,False,3,10.0,0.0,False,flat,,,57.0,277,-177.8,-212.9,https://www.openstreetmap.org/way/1325630827
+1325630832,,Kiçik Qala küçəsi 8/1,yes,False,False,3,10.0,0.0,False,flat,,,125.4,277,-166.1,-221.4,https://www.openstreetmap.org/way/1325630832
+1326224068,,2-ci Kiçik Qala döngəsi 6,yes,False,False,3,10.0,0.0,False,flat,,,119.5,277,-181.1,-209.1,https://www.openstreetmap.org/way/1326224068
+177288010,,,apartments,False,False,5,16.0,0.0,False,flat,,,174.4,278,-130.6,-245.9,https://www.openstreetmap.org/way/177288010
+809349516,Bakı Xanların Evi,,yes,False,False,2,7.0,0.0,True,flat,,,495.5,279,123.3,250.5,https://www.openstreetmap.org/way/809349516
+1325630813,,Kiçik Qala küçəsi 20,yes,False,False,3,10.0,0.0,False,flat,,,131.5,280,-223.8,-167.9,https://www.openstreetmap.org/way/1325630813
+1325630829,,Kiçik Qala küçəsi 10,yes,False,False,3,10.0,0.0,False,flat,,,203.0,281,-163.3,-228.6,https://www.openstreetmap.org/way/1325630829
+177288015,,,detached,False,False,2,7.0,0.0,False,flat,,,82.2,282,-144.0,-242.2,https://www.openstreetmap.org/way/177288015
+1378423614,,,yes,False,False,2,7.0,0.0,True,flat,,,462.1,282,72.7,272.4,https://www.openstreetmap.org/way/1378423614
+1414741409,,,yes,False,False,2,7.0,0.0,True,flat,,,143.1,282,45.1,278.2,https://www.openstreetmap.org/way/1414741409
+177288011,,,government,False,False,3,10.0,0.0,False,flat,,,92.4,283,-125.7,-253.2,https://www.openstreetmap.org/way/177288011
+177288162,,Kiçik Qala küçəsi 18,house,False,False,2,7.0,0.0,False,flat,,,100.8,284,-215.8,-185.0,https://www.openstreetmap.org/way/177288162
+1502989777,,,carport,False,False,1,3.5,0.0,True,flat,,,5.4,285,87.5,271.2,https://www.openstreetmap.org/way/1502989777
+177288159,,Kiçik Qala 16,retail,False,False,2,7.0,0.0,False,flat,,,241.3,286,-207.4,-196.2,https://www.openstreetmap.org/way/177288159
+809349518,Qədim Hamam,,yes,False,False,1,3.5,0.0,True,flat,,,447.8,286,-83.3,-273.1,https://www.openstreetmap.org/way/809349518
+1325630826,,2-cu Kiçik Qala döngəsi 2,yes,False,False,3,10.0,0.0,False,flat,,,81.9,287,-181.6,-222.2,https://www.openstreetmap.org/way/1325630826
+1325630828,,Kiçik Qala küçəsi 12,yes,False,False,3,10.0,0.0,False,flat,,,24.3,288,-176.3,-228.1,https://www.openstreetmap.org/way/1325630828
+809349519,,,yes,False,False,1,3.5,0.0,True,flat,,,1223.0,290,-48.9,-285.4,https://www.openstreetmap.org/way/809349519
+177288164,,Kiçik Qala 14,house,False,False,2,7.0,0.0,False,flat,,,121.6,291,-192.0,-218.2,https://www.openstreetmap.org/way/177288164
+446813419,,,yes,False,False,1,3.5,0.0,True,flat,,,40.8,291,-118.2,-265.7,https://www.openstreetmap.org/way/446813419
+152110144,Azərbaycan Dövlət İqtisad Universiteti,İstiqlaliyyət küç. 22,university,False,False,3,10.0,0.0,False,flat,,,4394.4,295,-250.5,155.4,https://www.openstreetmap.org/way/152110144
+153876698,Bakı Şəhəri İcra Hakimiyyəti,İstiqlaliyyət küç. 4,government,False,False,6,19.0,0.0,True,flat,,,3110.3,297,-288.8,68.2,https://www.openstreetmap.org/way/153876698
+299424046,,,yes,False,False,4,13.0,0.0,True,flat,,,1520.9,298,172.1,242.9,https://www.openstreetmap.org/way/299424046
+152190583,Four Seasons,Neftçilər pr. 1,hotel,False,False,9,28.0,0.0,True,flat,,,4019.1,300,-12.3,-299.9,https://www.openstreetmap.org/way/152190583
+446813414,,,yes,False,False,3,10.0,0.0,False,flat,,,52.5,304,-143.8,-268.2,https://www.openstreetmap.org/way/446813414
+694786373,Underground Bath of Baku,,yes,False,False,2,7.0,0.0,True,flat,,,624.1,304,132.2,273.9,https://www.openstreetmap.org/way/694786373
+1502989778,,,yes,False,False,3,10.0,0.0,True,flat,,,145.4,305,104.5,286.2,https://www.openstreetmap.org/way/1502989778
+279935608,Dənizkənarı Bulvar İdarəsi,,yes,False,False,2,7.0,0.0,True,flat,,,587.2,306,87.5,-292.8,https://www.openstreetmap.org/way/279935608
+153520484,,,train_station,False,False,3,10.0,0.0,True,pyramidal,,glass,1002.3,308,-307.0,-20.7,https://www.openstreetmap.org/way/153520484
+626038359,,,yes,False,False,3,10.0,0.0,False,flat,,,451.1,308,183.3,-247.1,https://www.openstreetmap.org/way/626038359
+-207275000,,Zərifə Əliyeva küç. 1,apartments,False,False,5,16.0,0.0,False,flat,,,1397.9,311,240.6,197.8,https://www.openstreetmap.org/relation/2072750
+1277818822,,,yes,False,False,3,10.0,0.0,False,flat,,,111.5,312,-302.3,-79.0,https://www.openstreetmap.org/way/1277818822
+-1753125300,La Kuku Baku,İstiqlaliyyət küçəsi,yes,False,False,3,10.0,0.0,False,flat,,,71.4,317,-301.4,-98.5,https://www.openstreetmap.org/relation/17531253
+133847240,,Əziz Əliyev küç. 6,yes,False,False,3,10.0,0.0,False,flat,,,970.4,321,216.9,236.3,https://www.openstreetmap.org/way/133847240
+-1753125301,La Kuku Baku,İstiqlaliyyət küçəsi,yes,False,False,3,10.0,0.0,False,flat,,,137.4,324,-308.9,-97.1,https://www.openstreetmap.org/relation/17531253
+1277818821,,,retail,False,False,1,3.5,0.0,True,flat,,,45.6,332,-326.9,-57.9,https://www.openstreetmap.org/way/1277818821
+1445714287,,,yes,False,False,3,10.0,0.0,False,flat,,,15.3,332,301.7,139.2,https://www.openstreetmap.org/way/1445714287
+133847239,,Məhəmməd Əmin Rəsulzadə küç. 5,yes,False,False,4,13.0,0.0,True,flat,,,1457.9,333,237.5,233.7,https://www.openstreetmap.org/way/133847239
+217366428,,İstiqlaliyyət küç. 45/1,yes,False,False,2,7.0,0.0,True,flat,,,710.3,342,-206.2,273.1,https://www.openstreetmap.org/way/217366428
+133641457,Konstitusiya Məhkəməsi,,yes,False,False,4,13.0,0.0,True,flat,,,1420.1,343,126.7,319.2,https://www.openstreetmap.org/way/133641457
+-287779200,,İstiqlaliyyət küç. 43,yes,False,False,2,7.0,0.0,True,flat,,,699.3,346,-233.2,255.7,https://www.openstreetmap.org/relation/2877792
+152184311,Azərbaycan Dövlət Kukla Teatrı,Neftçilər pr. 36,yes,False,False,3,10.0,0.0,False,flat,,,923.1,349,339.2,83.4,https://www.openstreetmap.org/way/152184311
+-287779000,,,yes,False,False,2,7.0,0.0,True,flat,,,3189.0,349,-151.7,314.6,https://www.openstreetmap.org/relation/2877790
+1272980704,Bubbles,Məhəmməd Əmin Rəsulzadə küç.,yes,False,False,3,10.0,0.0,False,flat,,,9.0,350,298.9,182.8,https://www.openstreetmap.org/way/1272980704
+1272980705,Expresscut,Məhəmməd Əmin Rəsulzadə küç.,yes,False,False,3,10.0,0.0,False,flat,,,9.5,352,306.7,172.4,https://www.openstreetmap.org/way/1272980705
+133641453,,Əziz Əliyev küç. 11,yes,False,False,3,10.0,0.0,True,flat,,,1282.1,354,146.4,322.7,https://www.openstreetmap.org/way/133641453
+327765450,,Əziz Əliyev küçəsi 1,yes,False,False,2,7.0,0.0,True,flat,,,1124.2,354,190.8,298.2,https://www.openstreetmap.org/way/327765450
+1335110601,,Əziz Əliyev küçəsi,construction,False,False,3,10.0,0.0,False,flat,,,516.1,356,187.0,302.6,https://www.openstreetmap.org/way/1335110601
+-287779300,,İstiqlaliyyət küç. 41,yes,False,False,3,10.0,0.0,False,flat,,,657.9,357,-262.8,240.9,https://www.openstreetmap.org/relation/2877793
+211461712,City Center / Monolit,Əhməd Cavad 15,retail,False,False,4,13.0,0.0,True,flat,,,2399.9,365,-102.3,350.8,https://www.openstreetmap.org/way/211461712
+224648430,,,roof,False,False,1,3.5,0.0,True,flat,,,126.8,366,42.7,-363.1,https://www.openstreetmap.org/way/224648430
+217366429,,,yes,False,False,3,10.0,0.0,False,flat,,,884.6,368,-290.2,226.1,https://www.openstreetmap.org/way/217366429
+467246405,,Məhəmməd Əmin Rəsulzadə küç. 2,apartments,False,False,5,16.0,0.0,False,flat,,,702.4,369,313.1,195.8,https://www.openstreetmap.org/way/467246405
+-576120300,,,yes,False,False,3,10.0,0.0,True,flat,,,2310.8,370,-228.0,291.2,https://www.openstreetmap.org/relation/5761203
+175835405,,Məmməd Əmin Rəsulzadə 4,yes,False,False,3,10.0,0.0,False,flat,,,1917.2,371,265.6,259.4,https://www.openstreetmap.org/way/175835405
+971028629,Love in Ferma,Neftçilər Prospekti,yes,False,False,3,10.0,0.0,False,flat,,,25.3,371,85.0,-360.8,https://www.openstreetmap.org/way/971028629
+217364413,,İstiqlaliyyət küçəsi 35,yes,False,False,3,10.0,0.0,False,flat,,,682.8,372,-342.3,146.5,https://www.openstreetmap.org/way/217364413
+299176531,Azərbaycan Dövlət Filarmoniyası,Niyazi küç. 6,yes,True,False,6,19.0,0.0,True,flat,,,136.3,373,-307.3,-210.9,https://www.openstreetmap.org/way/299176531
+133641456,Azərbaycan Həmkarlar İttifaqları Konfederasiyası,İstiqlaliyyət küç. 13,apartments,False,False,3,10.0,0.0,True,flat,,,1358.0,376,118.3,356.4,https://www.openstreetmap.org/way/133641456
+467246404,,Neftçilər pr. 111,apartments,False,False,5,16.0,0.0,False,flat,,,626.5,380,333.9,181.4,https://www.openstreetmap.org/way/467246404
+370817747,Azərbaycan Dövlət Filarmoniyası,Niyazi küç. 6,yes,True,False,1,3.5,0.0,True,flat,,,99.1,385,-333.1,-193.2,https://www.openstreetmap.org/way/370817747
+279588040,,Bünyad Sərdarov 2,yes,False,False,3,10.0,0.0,False,flat,,,203.4,389,-364.3,136.9,https://www.openstreetmap.org/way/279588040
+152190848,Azərbaycan Dövlət Filarmoniyası,Niyazi küç. 6,yes,False,True,2,7.0,0.0,True,flat,,,4052.6,391,-328.7,-212.6,https://www.openstreetmap.org/way/152190848
+196291859,,,apartments,False,False,8,25.0,0.0,True,flat,,,1005.7,392,-384.6,-76.0,https://www.openstreetmap.org/way/196291859
+175998194,,Əbdülkərim Əlizadə 4,yes,False,False,3,10.0,0.0,False,flat,,,533.9,394,267.7,289.7,https://www.openstreetmap.org/way/175998194
+133849579,,Əbdülkərim Əlizadə 3,yes,False,False,3,10.0,0.0,False,flat,,,677.6,395,239.6,314.1,https://www.openstreetmap.org/way/133849579
+387070882,,,yes,False,False,3,10.0,0.0,True,flat,,,1325.7,395,-278.2,280.4,https://www.openstreetmap.org/way/387070882
+175998193,,Zərifə Əliyeva 3,yes,False,False,3,10.0,0.0,False,flat,,,1322.0,396,297.3,262.3,https://www.openstreetmap.org/way/175998193
+387070885,Bakı Səadət Sarayı,Murtuza Muxtarov küçəsi,yes,False,False,3,10.0,0.0,True,flat,,,550.8,400,-297.4,267.3,https://www.openstreetmap.org/way/387070885
+133849582,,Məhəmməd Əmin Rəsulzadə küç. 6,yes,False,False,3,10.0,0.0,False,flat,,,2156.3,402,222.7,334.3,https://www.openstreetmap.org/way/133849582
+196291854,,İstiqlaliyyət küç.,yes,False,False,8,25.0,0.0,True,flat,,,2446.4,403,-401.5,-29.0,https://www.openstreetmap.org/way/196291854
+217364414,134 saylı Məktəb,İstiqlaliyyət küçəsi 33a,yes,False,False,3,10.0,0.0,False,flat,,,3801.0,405,-399.5,64.9,https://www.openstreetmap.org/way/217364414
+224638508,,Bünyad Sərdarov 4,yes,False,False,3,10.0,0.0,False,flat,,,490.6,410,-381.5,150.1,https://www.openstreetmap.org/way/224638508
+299176530,Azərbaycan Dövlət Filarmoniyası,Niyazi küç. 6,yes,True,False,6,19.0,0.0,True,flat,,,136.3,410,-326.6,-248.1,https://www.openstreetmap.org/way/299176530
+224638509,,,yes,False,False,3,10.0,0.0,False,flat,,,583.7,413,-375.6,172.2,https://www.openstreetmap.org/way/224638509
+387070884,,,yes,False,False,8,25.0,0.0,True,flat,,,503.7,415,-300.0,287.5,https://www.openstreetmap.org/way/387070884
+196291852,,İstiqlaliyyət küç.,residential,False,False,3,10.0,0.0,False,flat,,,421.9,417,-372.1,-188.4,https://www.openstreetmap.org/way/196291852
+280326291,,,yes,False,False,4,13.0,0.0,True,flat,,,2140.3,418,-7.9,417.9,https://www.openstreetmap.org/way/280326291
+175998196,,Əbdülkərim Əlizadə 6,yes,False,False,3,10.0,0.0,False,flat,,,818.3,419,295.1,296.9,https://www.openstreetmap.org/way/175998196
+175998195,,Zərifə Əliyeva 5,yes,False,False,3,10.0,0.0,False,flat,,,732.7,420,329.6,260.2,https://www.openstreetmap.org/way/175998195
+-287779100,,,yes,False,False,4,13.0,0.0,True,flat,,,7579.0,420,-358.2,218.9,https://www.openstreetmap.org/relation/2877791
+222090621,,,yes,False,False,4,13.0,0.0,True,flat,,,846.2,421,-95.1,410.0,https://www.openstreetmap.org/way/222090621
+299636544,,,apartments,False,False,4,13.0,0.0,True,flat,,,785.3,422,-410.9,-96.5,https://www.openstreetmap.org/way/299636544
+-263827300,,,apartments,False,False,5,16.0,0.0,False,flat,,,2254.9,422,-392.6,-155.2,https://www.openstreetmap.org/relation/2638273
+387096300,,,yes,False,False,10,31.0,0.0,True,flat,,,1066.7,423,-134.3,401.5,https://www.openstreetmap.org/way/387096300
+387096297,,,hospital,False,False,3,10.0,0.0,False,flat,,,1527.8,424,-182.7,382.9,https://www.openstreetmap.org/way/387096297
+-207274900,,,yes,False,False,3,10.0,0.0,False,flat,,,2062.0,424,113.4,408.3,https://www.openstreetmap.org/relation/2072749
+196291853,Qərb Universiteti,İstiqlaliyyət küçəsi,yes,False,False,3,10.0,0.0,False,flat,,,1307.4,426,-406.9,-124.5,https://www.openstreetmap.org/way/196291853
+133849583,,Əbdülkərim Əlizadə 5,yes,False,False,3,10.0,0.0,False,flat,,,1636.8,428,258.1,341.2,https://www.openstreetmap.org/way/133849583
+467246403,,Zərifə Əliyeva küç. 4,yes,False,False,3,10.0,0.0,False,flat,,,1206.7,430,362.5,230.7,https://www.openstreetmap.org/way/467246403
+133160748,Heydar Aliyev foundation,Niyazi küç. 3,yes,False,False,8,25.0,0.0,True,flat,,,1563.7,433,-125.0,-414.3,https://www.openstreetmap.org/way/133160748
+387096299,,,yes,False,False,1,3.5,0.0,True,flat,,,384.4,433,-123.4,414.8,https://www.openstreetmap.org/way/387096299
+279588041,,Bünyad Sərdarov 6,yes,False,False,3,10.0,0.0,False,flat,,,305.5,434,-406.5,152.5,https://www.openstreetmap.org/way/279588041
+387071128,Stay High Restobar,İslam Səfərli küçəsi 1A,yes,False,False,1,3.5,0.0,True,flat,,,392.4,436,-29.6,434.7,https://www.openstreetmap.org/way/387071128
+133849573,,,yes,False,False,3,10.0,0.0,False,flat,,,1459.3,437,190.4,393.9,https://www.openstreetmap.org/way/133849573
+387096298,,,yes,False,False,8,25.0,0.0,True,flat,,,294.7,438,-171.9,402.8,https://www.openstreetmap.org/way/387096298
+467246402,E&N Home,Neftçilər pr. 113,house,False,False,2,7.0,0.0,False,flat,,,528.7,438,380.9,215.6,https://www.openstreetmap.org/way/467246402
+175998192,,Tərlan Əliyarbəyov 3,apartments,False,False,5,16.0,0.0,False,flat,,,943.7,439,315.1,305.3,https://www.openstreetmap.org/way/175998192
+196291860,Venesiya Plaza,İstiqlaliyyət küçəsi 21,commercial,False,False,3,10.0,0.0,False,flat,,,1057.4,441,-378.6,-225.8,https://www.openstreetmap.org/way/196291860
+222090624,,,yes,False,False,3,10.0,0.0,False,flat,,,502.6,441,-56.8,437.7,https://www.openstreetmap.org/way/222090624
+380450179,,,yes,False,False,2,7.0,0.0,True,flat,,,1052.0,443,-273.4,349.2,https://www.openstreetmap.org/way/380450179
+133160753,,Niyazi küç. 5-7,yes,False,False,5,16.0,0.0,True,flat,,,1581.2,445,-178.9,-407.0,https://www.openstreetmap.org/way/133160753
+196291856,,,yes,False,False,3,10.0,0.0,False,flat,,,543.7,446,-446.0,-6.6,https://www.openstreetmap.org/way/196291856
+133849576,,,retail,False,False,2,7.0,0.0,False,flat,,,1151.5,448,155.9,419.7,https://www.openstreetmap.org/way/133849576
+222090619,,,yes,False,False,3,10.0,0.0,False,flat,,,1560.8,451,-442.5,89.1,https://www.openstreetmap.org/way/222090619
+482551190,,,yes,False,False,3,10.0,0.0,False,flat,,,495.9,451,-440.7,94.0,https://www.openstreetmap.org/way/482551190
+-397715600,,,yes,False,False,3,10.0,0.0,True,flat,,,1504.2,454,-296.7,-343.7,https://www.openstreetmap.org/relation/3977156
+387071130,,,yes,False,False,3,10.0,0.0,True,flat,,,796.3,457,-35.9,455.9,https://www.openstreetmap.org/way/387071130
+133160749,Socar Nəqliyyat idarəsi,Niyazi küçəsi 1,commercial,False,False,6,19.0,0.0,True,flat,,,2561.9,458,-61.0,-453.8,https://www.openstreetmap.org/way/133160749
+224638507,,,yes,False,False,3,10.0,0.0,False,flat,,,950.4,458,-425.4,171.1,https://www.openstreetmap.org/way/224638507
+221060411,,,yes,False,False,3,10.0,0.0,False,flat,,,839.1,462,-459.4,47.6,https://www.openstreetmap.org/way/221060411
+152110152,,Niyazi küç. 13,yes,False,False,3,10.0,0.0,True,flat,,,1921.2,463,-343.4,-311.2,https://www.openstreetmap.org/way/152110152
+387071127,,,yes,False,False,1,3.5,0.0,True,flat,,,850.9,466,28.9,464.6,https://www.openstreetmap.org/way/387071127
+133849574,,Tərlan Əliyarbəyov 6,yes,False,False,3,10.0,0.0,False,flat,,,554.7,470,331.6,332.9,https://www.openstreetmap.org/way/133849574
+176305751,,Zərifə Əliyeva 6,yes,False,False,3,10.0,0.0,False,flat,,,292.0,472,390.0,265.5,https://www.openstreetmap.org/way/176305751
+387071129,,,yes,False,False,1,3.5,0.0,True,flat,,,91.3,473,-4.9,472.7,https://www.openstreetmap.org/way/387071129
+221060414,Dövlət İdarəçilik Akademiyası,Mixail Lermontov küç. 74,yes,False,False,5,16.0,0.0,True,flat,,,3863.5,474,-473.3,-33.0,https://www.openstreetmap.org/way/221060414
+133849577,,,apartments,False,False,5,16.0,0.0,False,flat,,,659.3,478,220.4,423.9,https://www.openstreetmap.org/way/133849577
+176305752,,Tərlan Əliyarbəyov 7,yes,False,False,3,10.0,0.0,False,flat,,,503.0,480,305.3,370.6,https://www.openstreetmap.org/way/176305752
+-235391900,,Tərlan Əliyarbəyov 4,apartments,False,False,5,16.0,0.0,False,flat,,,1638.0,480,367.3,308.7,https://www.openstreetmap.org/relation/2353919
+222090622,,,yes,False,False,4,13.0,0.0,True,flat,,,899.1,481,-115.8,466.6,https://www.openstreetmap.org/way/222090622
+222090623,,,yes,False,False,3,10.0,0.0,False,flat,,,936.7,482,-66.3,477.6,https://www.openstreetmap.org/way/222090623
+-566698300,,,yes,False,False,3,10.0,0.0,True,flat,,,4136.6,484,-182.5,448.1,https://www.openstreetmap.org/relation/5666983
+152191870,,Zərifə Əliyeva küçəsi 8,yes,False,False,4,13.0,0.0,True,flat,,,2565.4,485,410.7,257.7,https://www.openstreetmap.org/way/152191870
+169688714,,Əbdülkərim Əlizadə 8,yes,False,False,3,10.0,0.0,False,flat,,,199.9,485,335.6,350.1,https://www.openstreetmap.org/way/169688714
+253081011,189 nömrəli məktəb,Nigar Rəfibəyli,yes,False,False,3,10.0,0.0,False,flat,,,2797.3,486,-287.0,391.6,https://www.openstreetmap.org/way/253081011
+133160755,,Şövkət Ələkbərova 1,yes,False,False,3,10.0,0.0,False,flat,,,1014.7,487,-169.9,-456.5,https://www.openstreetmap.org/way/133160755
+133849578,,,yes,False,False,3,10.0,0.0,False,flat,,,1214.9,488,189.4,450.0,https://www.openstreetmap.org/way/133849578
+176305756,,Tərlan Əliyarbəyov 8/2,yes,False,False,3,10.0,0.0,True,flat,,,395.3,488,292.2,390.8,https://www.openstreetmap.org/way/176305756
+133160754,,Şövkət Ələkbərova 1,yes,False,False,3,10.0,0.0,False,flat,,,805.0,490,-142.1,-469.2,https://www.openstreetmap.org/way/133160754
+1047089411,,Neftçilər pr. 70,yes,False,False,3,10.0,0.0,False,flat,,,744.7,491,-56.0,-488.0,https://www.openstreetmap.org/way/1047089411
+273101276,,,yes,False,False,2,5.0,0.0,True,flat,,,167.7,495,73.2,489.9,https://www.openstreetmap.org/way/273101276
+387071132,,,yes,False,False,2,7.0,0.0,True,flat,,,946.8,501,-29.3,499.7,https://www.openstreetmap.org/way/387071132
+133849575,,Tərlan Əliyarbəyov 10,yes,False,False,3,10.0,0.0,False,flat,,,472.4,502,268.0,424.2,https://www.openstreetmap.org/way/133849575
+299636545,,,yes,False,False,7,22.0,0.0,True,flat,,,810.9,502,-347.1,363.0,https://www.openstreetmap.org/way/299636545
+380450174,,,yes,False,False,1,3.5,0.0,True,flat,,,180.3,502,-234.9,443.7,https://www.openstreetmap.org/way/380450174
+-576120700,,,yes,False,False,2,7.0,0.0,True,flat,,,2353.8,502,15.8,501.9,https://www.openstreetmap.org/relation/5761207
+176828388,,Mixail Lermontov küç. 123,yes,False,False,3,10.0,0.0,False,flat,,,1134.6,503,-491.4,105.1,https://www.openstreetmap.org/way/176828388
+224638512,,,yes,False,False,12,37.0,0.0,True,flat,,,1787.4,503,-416.4,281.7,https://www.openstreetmap.org/way/224638512
+133160756,,Adil İsgəndərov 4,yes,False,False,3,10.0,0.0,False,flat,,,1070.7,504,-115.6,-490.3,https://www.openstreetmap.org/way/133160756
+169688713,AzerEnerji JSC,Əbdülkərim Əlizadə 10,commercial,False,False,3,10.0,0.0,False,flat,,,893.2,504,361.4,352.0,https://www.openstreetmap.org/way/169688713
+221060412,,,yes,False,False,3,10.0,0.0,False,flat,,,479.5,504,-500.6,60.9,https://www.openstreetmap.org/way/221060412
+380450673,,,yes,False,False,3,10.0,0.0,True,flat,,,3403.9,505,-367.5,345.7,https://www.openstreetmap.org/way/380450673
+317248780,,,yes,False,False,3,10.0,0.0,False,flat,,,1968.9,507,-272.7,-426.9,https://www.openstreetmap.org/way/317248780
+176305754,,Zeynalabdin Tağıyev 9,yes,False,False,3,10.0,0.0,False,flat,,,747.8,508,328.8,387.8,https://www.openstreetmap.org/way/176305754
+360221018,Carousel,,yes,False,False,2,7.0,0.0,True,flat,,,238.6,508,477.1,173.2,https://www.openstreetmap.org/way/360221018
+152302601,Prezident Aparatı,İstiqlaliyyət küçəsi 19,yes,False,False,9,28.0,0.0,True,flat,,,1808.5,509,-433.5,-266.5,https://www.openstreetmap.org/way/152302601
+176305750,,Zeynalabdin Tağıyev 5,yes,False,False,3,10.0,0.0,False,flat,,,397.3,509,392.7,323.7,https://www.openstreetmap.org/way/176305750
+176305753,,Zeynalabdin Tağıyev 7,yes,False,False,3,10.0,0.0,False,flat,,,452.3,509,380.4,339.0,https://www.openstreetmap.org/way/176305753
+360220302,Sədəf Milli Mətbəx - Bulvar,,yes,False,False,2,7.0,0.0,True,flat,,,426.4,509,51.7,-506.1,https://www.openstreetmap.org/way/360220302
+169689673,,,yes,False,False,8,25.0,0.0,True,flat,,,821.2,511,316.7,400.8,https://www.openstreetmap.org/way/169689673
+176305747,,Zeynalabdin Tağıyev 3,yes,False,False,3,10.0,0.0,False,flat,,,492.9,511,401.6,315.8,https://www.openstreetmap.org/way/176305747
+176828389,,Bünyad Sərdarov 3,yes,False,False,3,10.0,0.0,False,flat,,,467.0,521,-501.2,142.1,https://www.openstreetmap.org/way/176828389
+317248268,,,yes,False,False,3,10.0,0.0,False,flat,,,404.7,524,-225.6,-473.3,https://www.openstreetmap.org/way/317248268
+196291855,,,yes,False,False,5,16.0,0.0,True,flat,,,676.9,525,-523.8,-32.5,https://www.openstreetmap.org/way/196291855
+219678381,,,yes,False,False,4,13.0,0.0,True,flat,,,2193.1,525,-466.5,-241.3,https://www.openstreetmap.org/way/219678381
+-234665000,,,yes,False,False,3,10.0,0.0,False,flat,,,1727.0,525,258.0,457.4,https://www.openstreetmap.org/relation/2346650
+169688229,La Casa Hotel Baku,Zeynalabdin Tağıyev 15/4,yes,False,False,2,7.0,0.0,True,flat,,,766.6,526,291.2,438.4,https://www.openstreetmap.org/way/169688229
+380450177,,,yes,False,False,3,10.0,0.0,True,flat,,,154.1,527,-188.4,492.5,https://www.openstreetmap.org/way/380450177
+176827460,,,yes,False,False,3,10.0,0.0,True,flat,,,820.6,528,-496.2,181.9,https://www.openstreetmap.org/way/176827460
+133160759,,Neftchilar 69,yes,False,False,3,10.0,0.0,False,flat,,,396.7,530,-74.5,-525.0,https://www.openstreetmap.org/way/133160759
+299636548,,,yes,False,False,4,13.0,0.0,True,flat,,,1326.9,534,-462.9,266.5,https://www.openstreetmap.org/way/299636548
+175763818,,,yes,False,False,2,5.0,0.0,True,flat,,,188.2,537,79.8,531.3,https://www.openstreetmap.org/way/175763818
+175703586,,,yes,False,False,3,10.0,0.0,False,flat,,,1005.7,538,231.1,486.2,https://www.openstreetmap.org/way/175703586
+176828390,,Bünyad Sərdarov 5,yes,False,False,3,10.0,0.0,False,flat,,,563.4,540,-521.0,143.8,https://www.openstreetmap.org/way/176828390
+380443640,,,yes,False,False,3,10.0,0.0,False,flat,,,571.4,541,-429.9,329.2,https://www.openstreetmap.org/way/380443640
+1375870384,,,yes,False,False,3,10.0,0.0,False,flat,,,447.3,541,-205.6,500.8,https://www.openstreetmap.org/way/1375870384
+196291858,,,yes,False,False,5,16.0,0.0,True,flat,,,537.8,543,-540.6,-52.1,https://www.openstreetmap.org/way/196291858
+-566698200,Daxili İşlər Nazirliyi,Azərbaycan prospekti,yes,False,False,7,22.0,0.0,True,flat,,,2039.2,543,-168.3,516.3,https://www.openstreetmap.org/relation/5666982
+467246408,,Zeynalabdin Tağıyev 2,yes,False,False,3,10.0,0.0,True,flat,,,178.6,545,457.3,297.2,https://www.openstreetmap.org/way/467246408
+280424615,,,yes,False,False,3,10.0,0.0,False,flat,,,1170.4,546,-353.6,-416.6,https://www.openstreetmap.org/way/280424615
+380450176,,,yes,False,False,2,7.0,0.0,True,flat,,,430.8,546,-218.6,499.9,https://www.openstreetmap.org/way/380450176
+133160757,,Adil İsgəndərov 3,yes,False,False,3,10.0,0.0,False,flat,,,902.8,547,-173.8,-519.1,https://www.openstreetmap.org/way/133160757
+360220304,Kiçik Venesiya Restoran,,yes,False,False,2,7.0,0.0,True,flat,,,314.8,551,47.8,-549.0,https://www.openstreetmap.org/way/360220304
+176305749,,Zeynalabdin Tağıyev 4,yes,False,False,3,10.0,0.0,False,flat,,,2497.3,552,416.2,362.4,https://www.openstreetmap.org/way/176305749
+153885407,,Zeynalabdin Tağıyev 8,yes,False,False,3,10.0,0.0,False,flat,,,185.6,553,342.0,434.6,https://www.openstreetmap.org/way/153885407
+153876708,Mərkəzi Univermaq,Azərbaycan prospekti 6,yes,False,False,5,15.0,0.0,True,flat,,,1978.4,555,-70.0,550.1,https://www.openstreetmap.org/way/153876708
+176305746,,Əbdülkərim Əlizadə 12,yes,False,False,3,10.0,0.0,False,flat,,,811.3,555,397.4,387.1,https://www.openstreetmap.org/way/176305746
+380450175,,,yes,False,False,3,10.0,0.0,True,flat,,,171.4,555,-198.7,518.5,https://www.openstreetmap.org/way/380450175
+467246409,,Neftçilər pr. 117,yes,False,False,3,10.0,0.0,True,flat,,,517.1,556,474.0,290.7,https://www.openstreetmap.org/way/467246409
+467246407,,Zərifə Əliyeva küç. 10,yes,False,False,3,10.0,0.0,False,flat,,,411.6,560,461.1,317.1,https://www.openstreetmap.org/way/467246407
+693681402,,,yes,False,False,3,10.0,0.0,True,flat,,,411.6,561,461.1,319.0,https://www.openstreetmap.org/way/693681402
+-566640500,,,yes,False,False,4,13.0,0.0,True,flat,,,5094.2,561,-290.4,479.7,https://www.openstreetmap.org/relation/5666405
+153885403,,Zeynalabdin Tağıyev 8,yes,False,False,3,10.0,0.0,False,flat,,,426.0,562,359.3,432.2,https://www.openstreetmap.org/way/153885403
+176827458,,,yes,False,False,3,10.0,0.0,False,flat,,,619.8,562,-531.0,184.8,https://www.openstreetmap.org/way/176827458
+299177307,,,yes,False,False,9,28.0,0.0,True,flat,,,484.1,565,-432.3,-364.1,https://www.openstreetmap.org/way/299177307
+133880041,,,yes,False,False,3,10.0,0.0,False,flat,,,1217.1,566,240.1,512.9,https://www.openstreetmap.org/way/133880041
+153885412,,Əbdülkərim Əlizadə 11,yes,False,False,3,10.0,0.0,False,flat,,,785.2,566,373.1,426.2,https://www.openstreetmap.org/way/153885412
+175966511,,Zeynalabdin Tağıyev 10,yes,False,False,3,10.0,0.0,False,flat,,,502.6,567,335.0,456.9,https://www.openstreetmap.org/way/175966511
+153885406,,Zeynalabdin Tağıyev 12,yes,False,False,3,10.0,0.0,False,flat,,,537.6,568,308.0,476.9,https://www.openstreetmap.org/way/153885406
+176827462,,,yes,False,False,3,10.0,0.0,True,flat,,,1186.0,568,-520.2,229.2,https://www.openstreetmap.org/way/176827462
+467246410,,Yusif Məmmədəliyev 1,yes,False,False,3,10.0,0.0,True,flat,,,253.8,568,475.5,311.1,https://www.openstreetmap.org/way/467246410
+380443648,,,yes,False,False,3,10.0,0.0,False,flat,,,563.4,569,-444.5,355.2,https://www.openstreetmap.org/way/380443648
+176827459,,,yes,False,False,2,7.0,0.0,True,flat,,,430.3,570,-527.4,215.2,https://www.openstreetmap.org/way/176827459
+153133974,,,yes,False,False,3,10.0,0.0,False,flat,,,1887.0,573,-247.2,-517.2,https://www.openstreetmap.org/way/153133974
+-566697300,,,yes,False,False,2,7.0,0.0,True,flat,,,2082.9,573,-7.1,573.2,https://www.openstreetmap.org/relation/5666973
+221060413,,,yes,False,False,3,10.0,0.0,False,flat,,,1209.6,574,-569.1,71.2,https://www.openstreetmap.org/way/221060413
+224638488,,,yes,False,False,3,10.0,0.0,True,flat,,,4645.9,577,-576.6,-5.8,https://www.openstreetmap.org/way/224638488
+380444859,,,yes,False,False,4,13.0,0.0,True,flat,,,1051.6,578,-368.6,445.0,https://www.openstreetmap.org/way/380444859
+175966512,,Zeynalabdin Tağıyev 14,yes,False,False,3,10.0,0.0,False,flat,,,631.5,579,295.1,498.6,https://www.openstreetmap.org/way/175966512
+175966517,,Yusif Məmmədəliyev 9,yes,False,False,3,10.0,0.0,False,flat,,,578.2,579,365.1,449.6,https://www.openstreetmap.org/way/175966517
+224638492,,Bünyad Sərdarov 9,yes,False,False,3,10.0,0.0,False,flat,,,2002.0,579,-567.4,116.8,https://www.openstreetmap.org/way/224638492
+360221790,,,yes,False,False,1,3.5,0.0,True,flat,,,131.7,579,537.7,213.8,https://www.openstreetmap.org/way/360221790
+380444857,,,yes,False,False,3,10.0,0.0,True,flat,,,1042.1,579,-382.6,434.1,https://www.openstreetmap.org/way/380444857
+380444866,,,yes,False,False,4,13.0,0.0,True,flat,,,831.5,580,-412.8,407.7,https://www.openstreetmap.org/way/380444866
+-566697400,,,yes,False,False,2,7.0,0.0,True,flat,,,1922.8,584,49.9,581.5,https://www.openstreetmap.org/relation/5666974
+133160760,,Neftçilər pr. 67,yes,False,False,3,10.0,0.0,False,flat,,,1662.9,585,-107.0,-575.3,https://www.openstreetmap.org/way/133160760
+153885408,Respawn Pub & Bar,Yusif Məmmədəliyev 15A,yes,False,False,3,10.0,0.0,False,flat,,,559.9,586,347.7,471.1,https://www.openstreetmap.org/way/153885408
+373039169,,,yes,False,False,3,10.0,0.0,True,flat,,,475.7,589,-411.0,-421.8,https://www.openstreetmap.org/way/373039169
+380443643,,,yes,False,False,1,3.5,0.0,True,flat,,,89.3,590,-454.1,377.5,https://www.openstreetmap.org/way/380443643
+1527793777,,,yes,False,False,1,3.5,0.0,True,flat,,,106.3,590,558.5,189.9,https://www.openstreetmap.org/way/1527793777
+133160758,,Adil İsgəndərov küç.,yes,False,False,3,10.0,0.0,False,flat,,,1715.6,591,-153.8,-570.8,https://www.openstreetmap.org/way/133160758
+175966514,,Zeynalabdin Tağıyev 16,yes,False,False,3,10.0,0.0,False,flat,,,624.4,591,279.5,520.8,https://www.openstreetmap.org/way/175966514
+152191003,Beynəlxalq Muğam Mərkəzi,Dənizkənarı küçəsi 30,yes,False,False,4,13.0,0.0,True,flat,,,2656.3,594,-27.3,-593.8,https://www.openstreetmap.org/way/152191003
+872931950,Teze Bey Hamami . taze bey hamam,,yes,False,False,1,3.5,0.0,True,flat,,,182.0,597,-591.7,78.4,https://www.openstreetmap.org/way/872931950
+176827461,,,yes,False,False,10,31.0,0.0,True,flat,,,961.9,598,-558.1,213.4,https://www.openstreetmap.org/way/176827461
+380443646,,,yes,False,False,3,10.0,0.0,False,flat,,,400.7,598,-446.0,398.3,https://www.openstreetmap.org/way/380443646
+467250377,,Əbdülkərim Əlizadə 14,yes,False,False,3,10.0,0.0,False,flat,,,165.5,599,430.7,416.4,https://www.openstreetmap.org/way/467250377
+176305757,,Yusif Məmmədəliyev 4,yes,False,False,3,10.0,0.0,True,flat,,,748.1,600,466.2,378.0,https://www.openstreetmap.org/way/176305757
+380444867,,,yes,False,False,2,7.0,0.0,True,flat,,,606.3,601,-422.2,427.7,https://www.openstreetmap.org/way/380444867
+465003801,,Yusif Məmmədəliyev 2,yes,False,False,3,10.0,0.0,True,flat,,,327.1,601,493.7,343.5,https://www.openstreetmap.org/way/465003801
+153885404,,Yusif Məmmədəliyev 13,yes,False,False,3,10.0,0.0,False,flat,,,525.3,602,335.6,500.3,https://www.openstreetmap.org/way/153885404
+380443651,,,yes,False,False,2,7.0,0.0,True,flat,,,220.1,602,-472.2,374.1,https://www.openstreetmap.org/way/380443651
+467250376,,Yusif Məmmədəliyev 6,yes,False,False,3,10.0,0.0,False,flat,,,274.6,602,445.2,405.2,https://www.openstreetmap.org/way/467250376
+222090625,,,yes,False,False,4,13.0,0.0,True,flat,,,1615.1,604,-166.9,580.3,https://www.openstreetmap.org/way/222090625
+465003805,,Neftçilər pr. 119,yes,False,False,3,10.0,0.0,True,flat,,,611.2,605,510.6,325.4,https://www.openstreetmap.org/way/465003805
+-566697500,,,yes,False,False,2,7.0,0.0,True,flat,,,2555.6,605,-210.1,567.8,https://www.openstreetmap.org/relation/5666975
+175966513,,Yusif Məmmədəliyev 15,yes,False,False,3,10.0,0.0,False,flat,,,760.0,606,314.4,517.7,https://www.openstreetmap.org/way/175966513
+152302632,,,yes,False,False,3,10.0,0.0,False,flat,,,893.5,607,-448.7,-408.0,https://www.openstreetmap.org/way/152302632
+133142224,,Yusif Məmmədəliyev 8,yes,False,False,4,13.0,0.0,True,flat,,,426.7,608,408.8,450.3,https://www.openstreetmap.org/way/133142224
+1527793778,,,yes,False,False,1,3.5,0.0,True,flat,,,63.6,608,576.3,193.9,https://www.openstreetmap.org/way/1527793778
+175966516,,Zeynalabdin Tağıyev 18,yes,False,False,3,10.0,0.0,False,flat,,,816.1,610,261.9,550.5,https://www.openstreetmap.org/way/175966516
+299636543,,,yes,False,False,5,16.0,0.0,True,flat,,,3937.0,611,-507.4,339.6,https://www.openstreetmap.org/way/299636543
+-566614600,,,yes,False,False,3,10.0,0.0,True,flat,,,4421.9,612,-313.1,526.2,https://www.openstreetmap.org/relation/5666146
+467250378,,Əbdülkərim Əlizadə 16,yes,False,False,3,10.0,0.0,False,flat,,,197.1,613,437.9,429.0,https://www.openstreetmap.org/way/467250378
+-566698400,,,yes,False,False,3,10.0,0.0,True,flat,,,3288.7,613,-88.4,606.5,https://www.openstreetmap.org/relation/5666984
+153876688,,,yes,False,False,2,5.0,0.0,True,flat,,,672.9,614,105.7,604.8,https://www.openstreetmap.org/way/153876688
+373039167,,,yes,False,False,3,10.0,0.0,True,flat,,,475.6,614,-409.7,-456.9,https://www.openstreetmap.org/way/373039167
+176305755,,Zərifə Əliyeva küç. 15,yes,False,False,3,10.0,0.0,True,flat,,,590.2,615,482.7,381.5,https://www.openstreetmap.org/way/176305755
+152317190,Nazirlər Kabineti,Lermontov küç. 68,yes,False,False,7,22.0,0.0,True,flat,,,3015.1,616,-546.9,-282.9,https://www.openstreetmap.org/way/152317190
+465003802,,Zərifə Əliyeva küç. 14,yes,False,False,2,7.0,0.0,True,flat,,,329.3,616,506.4,350.8,https://www.openstreetmap.org/way/465003802
+175839292,,Əbdülkərim Əlizadə 13,yes,False,False,4,13.0,0.0,True,flat,,,267.3,618,421.8,451.2,https://www.openstreetmap.org/way/175839292
+153876690,,Yusif Məmmədəliyev 10,yes,False,False,3,10.0,0.0,True,flat,,,535.8,620,398.0,475.5,https://www.openstreetmap.org/way/153876690
+380443657,,,yes,False,False,3,10.0,0.0,False,flat,,,619.2,622,-471.0,406.2,https://www.openstreetmap.org/way/380443657
+152317228,,,apartments,False,False,5,16.0,0.0,False,flat,,,4296.8,624,-609.8,-133.9,https://www.openstreetmap.org/way/152317228
+153885409,,Yusif Məmmədəliyev 12,yes,False,False,3,10.0,0.0,True,flat,,,495.9,624,383.6,492.2,https://www.openstreetmap.org/way/153885409
+318180621,Mirvari Kafe,Neftçilər Prospekti,yes,False,False,2,7.0,0.0,True,flat,,,286.9,625,603.0,163.4,https://www.openstreetmap.org/way/318180621
+175966515,,Yusif Məmmədəliyev 17,yes,False,False,2,7.0,0.0,True,flat,,,347.8,626,302.2,548.0,https://www.openstreetmap.org/way/175966515
+299177305,,,yes,False,False,3,10.0,0.0,True,flat,,,618.1,626,417.3,-466.0,https://www.openstreetmap.org/way/299177305
+133880999,,Yusif Məmmədəliyev 21,apartments,False,False,4,13.0,0.0,True,flat,,,1164.9,627,255.0,572.7,https://www.openstreetmap.org/way/133880999
+133881000,,Yusif Məmmədəliyev 19,yes,False,False,3,10.0,0.0,False,flat,,,791.8,627,278.3,562.1,https://www.openstreetmap.org/way/133881000
+224638495,,Bünyad Sərdarov 11,yes,False,False,3,10.0,0.0,False,flat,,,747.2,628,-606.4,162.1,https://www.openstreetmap.org/way/224638495
+380443660,,,yes,False,False,8,25.0,0.0,True,flat,,,551.0,629,-571.6,262.9,https://www.openstreetmap.org/way/380443660
+-572160900,,,yes,False,False,3,10.0,0.0,True,flat,,,1960.1,629,-21.1,628.4,https://www.openstreetmap.org/relation/5721609
+299636547,,,yes,False,False,12,37.0,0.0,True,flat,,,2388.5,630,-555.5,298.1,https://www.openstreetmap.org/way/299636547
+-234789300,,Yusif Məmmədəliyev 14,yes,False,False,3,10.0,0.0,False,flat,,,616.1,630,373.3,507.8,https://www.openstreetmap.org/relation/2347893
+280424614,,,yes,False,False,4,13.0,0.0,True,flat,,,554.1,632,-312.6,-549.0,https://www.openstreetmap.org/way/280424614
+465003804,,Neftçilər pr. 121,yes,False,False,3,10.0,0.0,True,flat,,,440.4,632,535.1,337.1,https://www.openstreetmap.org/way/465003804
+224638489,,,yes,False,False,12,37.0,0.0,True,flat,,,1309.2,633,-615.8,-147.1,https://www.openstreetmap.org/way/224638489
+176301109,,,yes,False,False,3,10.0,0.0,False,flat,,,1011.5,636,132.5,621.8,https://www.openstreetmap.org/way/176301109
+299177306,,,yes,False,False,1,3.5,0.0,True,flat,,,1259.7,641,436.5,-469.5,https://www.openstreetmap.org/way/299177306
+153876681,,,yes,False,False,12,37.0,0.0,True,flat,,,999.0,642,37.1,641.2,https://www.openstreetmap.org/way/153876681
+152316984,,,yes,False,False,3,10.0,0.0,True,flat,,,2183.6,646,-507.2,-400.0,https://www.openstreetmap.org/way/152316984
+224638496,,,yes,False,False,3,10.0,0.0,False,flat,,,1397.3,646,-638.1,103.3,https://www.openstreetmap.org/way/224638496
+-566697600,,,yes,False,False,3,10.0,0.0,True,flat,,,3951.1,647,-404.9,504.5,https://www.openstreetmap.org/relation/5666976
+280424603,,,yes,False,False,3,10.0,0.0,False,flat,,,2763.9,653,-436.8,-485.3,https://www.openstreetmap.org/way/280424603

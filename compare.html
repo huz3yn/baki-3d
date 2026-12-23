@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bakı 3D: üslub müqayisəsi</title>
+<style>
+html,body{margin:0;height:100%;background:#1c2226;overflow:hidden;font:500 15px system-ui,sans-serif;color:#fff}
+iframe{position:fixed;inset:0;width:100%;height:100%;border:0;opacity:.01;pointer-events:none}
+#cmp{position:fixed;inset:0;touch-action:none;cursor:ew-resize;visibility:hidden}
+#cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;user-select:none;-webkit-user-drag:none}
+#b{clip-path:inset(0 0 0 var(--x))}
+#bar{position:absolute;top:0;bottom:0;left:var(--x);width:3px;margin-left:-1.5px;background:#fff}
+#bar::after{content:"◂ ▸";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:#fff;color:#1c2226;border-radius:20px;padding:8px 10px;white-space:nowrap;font-size:14px}
+a{position:fixed;bottom:34px;color:#fff;background:#12181cd9;padding:9px 13px;border-radius:6px;text-decoration:none;visibility:hidden}
+a:hover,a:focus-visible{background:#000}
+#la{left:12px}#lb{right:12px}
+#msg{position:fixed;inset:0;display:grid;place-items:center;background:#1c2226}
+#credit{position:fixed;right:8px;bottom:6px;font-size:11px;text-shadow:0 1px 2px #000a}
+</style>
+</head>
+<body>
+<div id="cmp" role="slider" tabindex="0" aria-label="İndiki və qızılı üslubun müqayisəsi" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" style="--x:50%"><img id="a" alt="İndiki üslub"><img id="b" alt="Qızılı üslub"><div id="bar"></div></div>
+<a id="la">İndiki üslubda gəz</a><a id="lb">Qızılı üslubda gəz</a>
+<div id="msg" role="status"></div>
+<div id="credit">© OpenStreetMap contributors (ODbL) · GlobalBuildingAtlas · SRTM NASA/USGS</div>
+<script type="module">
+// Renders the same camera in both looks, one after the other so only one city is in memory at a time.
+const $ = id => document.getElementById(id), cam = new URLSearchParams(location.search).get('cam') || '192,18,88,166,-6,-14';
+const shoot = async (style, img, n) => {
+  $('msg').textContent = `Səhnə hazırlanır: ${n}/2`;
+  const f = document.createElement('iframe'); f.src = `/?style=${style}&fixed&cam=${cam}`; document.body.prepend(f);
+  const t0 = performance.now(); while (!f.contentWindow.__g) { if (performance.now() - t0 > 90000) throw new Error(style); await new Promise(r => setTimeout(r, 200)); }
+  await new Promise(r => setTimeout(r, 900));
+  const { renderer, scene, camera } = f.contentWindow.__g; renderer.setPixelRatio(Math.max(1, Math.min(devicePixelRatio, 1.5))); renderer.setSize(innerWidth, innerHeight);
+  scene.children.forEach(c => c.userData.cull?.(camera)); renderer.render(scene, camera);
+  const blob = await new Promise(r => { renderer.domElement.toBlob(r, 'image/png'); });
+  img.src = URL.createObjectURL(blob); await img.decode(); renderer.setAnimationLoop(null); renderer.forceContextLoss(); f.remove();
+};
+try { await shoot('real', $('a'), 1); await shoot('gold', $('b'), 2); $('msg').remove(); $('cmp').style.visibility = $('la').style.visibility = $('lb').style.visibility = 'visible'; }
+catch (e) { $('msg').textContent = 'Səhnə yüklənmədi. Səhifəni yenilə.'; throw e; }
+$('la').href = '/?style=real&cam=' + cam; $('lb').href = '/?style=gold&cam=' + cam;
+let x = 50; const set = v => { x = Math.max(0, Math.min(100, v)); $('cmp').style.setProperty('--x', x + '%'); $('cmp').setAttribute('aria-valuenow', Math.round(x)); };
+$('cmp').onpointerdown = e => { $('cmp').setPointerCapture(e.pointerId); set(e.clientX / innerWidth * 100); };
+$('cmp').onpointermove = e => { if (e.buttons) set(e.clientX / innerWidth * 100); };
+$('cmp').onkeydown = e => { const d = { ArrowLeft: -4, ArrowRight: 4 }[e.key]; if (d) { e.preventDefault(); set(x + d); } };
+</script>
+</body>
+</html>
